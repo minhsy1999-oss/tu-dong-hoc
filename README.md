@@ -1,6 +1,6 @@
 # Tự động học
 
-Ứng dụng hỗ trợ học tập cá nhân trên nền tảng **Bình dân học vụ số** (**Ninh Bình** & **CBCC NQ57**) cho **macOS** và **Windows 10/11**.
+Ứng dụng hỗ trợ học tập cá nhân trên nền tảng Học trực tuyến cho **macOS** và **Windows 10/11**.
 
 > **Lưu ý:**
 > - Ứng dụng được phát triển dành cho mục đích cá nhân, không dành cho mục đích kinh doanh.
