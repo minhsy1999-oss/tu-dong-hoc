@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-01T08:56:26Z",
-  "count": 14,
+  "updated_at": "2027-01-01T08:57:39Z",
+  "count": 15,
   "entries": [
     {
       "code": "D05013",
@@ -11,7 +11,7 @@
       "filename": "D05013.cpp",
       "source_code": "#include <iostream>\n#include <vector>\n#include <algorithm>\n\nusing namespace std;\n\nstruct Node {\n    int val;\n    Node* left;\n    Node* right;\n    Node(int x) : val(x), left(nullptr), right(nullptr) {}\n};\n\nNode* buildBalancedBST(const vector<int>& a, int l, int r) {\n    if (l > r) return nullptr;\n    int mid = l + (r - l) / 2;\n    Node* root = new Node(a[mid]);\n    root->left = buildBalancedBST(a, l, mid - 1);\n    root->right = buildBalancedBST(a, mid + 1, r);\n    return root;\n}\n\nvoid postOrder(Node* root, vector<int>& res) {\n    if (!root) return;\n    postOrder(root->left, res);\n    postOrder(root->right, res);\n    res.push_back(root->val);\n}\n\nvoid freeTree(Node* root) {\n    if (!root) return;\n    freeTree(root->left);\n    freeTree(root->right);\n    delete root;\n}\n\nvoid solve() {\n    int n;\n    if (!(cin >> n)) return;\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n    sort(a.begin(), a.end());\n    Node* root = buildBalancedBST(a, 0, n - 1);\n    vector<int> res;\n    postOrder(root, res);\n    for (int i = 0; i < n; ++i) {\n        cout << res[i] << (i == n - 1 ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n    freeTree(root);\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "D05014",
@@ -21,7 +21,7 @@
       "filename": "D05014.cpp",
       "source_code": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n#include <queue>\n\nusing namespace std;\n\nstruct Node {\n    string val;\n    Node* left;\n    Node* right;\n    Node(string v) : val(v), left(nullptr), right(nullptr) {}\n};\n\nvoid NRL(Node* root, vector<string>& result) {\n    if (root == nullptr) return;\n    result.push_back(root->val);\n    NRL(root->right, result);\n    NRL(root->left, result);\n}\n\nvoid solve() {\n    string s;\n    getline(cin, s);\n    if (s.empty()) {\n        getline(cin, s);\n    }\n    stringstream ss(s);\n    string item;\n    vector<string> tokens;\n    while (ss >> item) {\n        tokens.push_back(item);\n    }\n    if (tokens.empty() || tokens[0] == \"N\") {\n        cout << endl;\n        return;\n    }\n    \n    Node* root = new Node(tokens[0]);\n    queue<Node*> q;\n    q.push(root);\n    size_t i = 1;\n    while (!q.empty() && i < tokens.size()) {\n        Node* curr = q.front();\n        q.pop();\n        \n        if (i < tokens.size()) {\n            if (tokens[i] != \"N\") {\n                curr->left = new Node(tokens[i]);\n                q.push(curr->left);\n            }\n            i++;\n        }\n        \n        if (i < tokens.size()) {\n            if (tokens[i] != \"N\") {\n                curr->right = new Node(tokens[i]);\n                q.push(curr->right);\n            }\n            i++;\n        }\n    }\n    \n    vector<string> result;\n    NRL(root, result);\n    for (size_t j = 0; j < result.size(); ++j) {\n        cout << result[j] << (j + 1 == result.size() ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        string dummy;\n        getline(cin, dummy);\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "D05015",
@@ -31,7 +31,7 @@
       "filename": "D05015.cpp",
       "source_code": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n#include <queue>\n\nusing namespace std;\n\nstruct Node {\n    string val;\n    Node* left;\n    Node* right;\n    Node(string v) : val(v), left(nullptr), right(nullptr) {}\n};\n\nvoid rnl(Node* root, vector<string>& res) {\n    if (!root) return;\n    rnl(root->right, res);\n    res.push_back(root->val);\n    rnl(root->left, res);\n}\n\nvoid solve() {\n    string s;\n    getline(cin, s);\n    if (s.empty()) {\n        getline(cin, s);\n    }\n    stringstream ss(s);\n    string val;\n    if (!(ss >> val)) return;\n    \n    Node* root = new Node(val);\n    queue<Node*> q;\n    q.push(root);\n    \n    while (ss >> val) {\n        Node* curr = q.front();\n        q.pop();\n        \n        if (val != \"N\") {\n            curr->left = new Node(val);\n            q.push(curr->left);\n        }\n        \n        if (ss >> val) {\n            if (val != \"N\") {\n                curr->right = new Node(val);\n                q.push(curr->right);\n            }\n        }\n    }\n    \n    vector<string> res;\n    rnl(root, res);\n    for (int i = 0; i < res.size(); ++i) {\n        cout << res[i] << (i == res.size() - 1 ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        string dummy;\n        getline(cin, dummy);\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O1001",
@@ -41,7 +41,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        StringBuilder sb = new StringBuilder();\n        \n        while (t-- > 0) {\n            int n = sc.nextInt();\n            int[] a = new int[n];\n            for (int i = 0; i < n; i++) {\n                a[i] = sc.nextInt();\n            }\n            Arrays.sort(a);\n            for (int i = 0; i < n; i++) {\n                sb.append(a[i]);\n                if (i < n - 1) {\n                    sb.append(\" \");\n                }\n            }\n            sb.append(\"\\n\");\n        }\n        System.out.print(sb.toString());\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O1005",
@@ -51,7 +51,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNextInt()) {\n            int t = sc.nextInt();\n            while (t-- > 0) {\n                String x = sc.next();\n                String y = sc.next();\n                BigInteger X = new BigInteger(x);\n                BigInteger Y = new BigInteger(y);\n                System.out.println(X.add(Y));\n            }\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O1006",
@@ -61,7 +61,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            long a = sc.nextLong();\n            String bStr = sc.next();\n            BigInteger b = new BigInteger(bStr);\n            BigInteger aBig = BigInteger.valueOf(a);\n            BigInteger gcd = aBig.gcd(b);\n            System.out.println(gcd.toString());\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O1008",
@@ -71,7 +71,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNext()) {\n            String s = sc.next();\n            HashSet<Character> set = new HashSet<Character>();\n            for (int i = 0; i < s.length(); i++) {\n                set.add(s.charAt(i));\n            }\n            System.out.println(set.size());\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O1009",
@@ -81,7 +81,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            BigInteger a = new BigInteger(sc.next());\n            BigInteger b = new BigInteger(sc.next());\n            \n            BigInteger zero = BigInteger.ZERO;\n            boolean cond1 = !b.equals(zero) && a.mod(b).equals(zero);\n            boolean cond2 = !a.equals(zero) && b.mod(a).equals(zero);\n            \n            if (cond1 || cond2) {\n                System.out.println(\"YES\");\n            } else {\n                System.out.println(\"NO\");\n            }\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O1011",
@@ -91,7 +91,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            int n = sc.nextInt();\n            TreeSet<Integer> evens = new TreeSet<Integer>();\n            TreeSet<Integer> odds = new TreeSet<Integer>(Collections.reverseOrder());\n            \n            for (int i = 0; i < n; i++) {\n                int x = sc.nextInt();\n                if (x % 2 == 0) {\n                    evens.add(x);\n                } else {\n                    odds.add(x);\n                }\n            }\n            \n            StringBuilder sb1 = new StringBuilder();\n            for (int x : evens) {\n                if (sb1.length() > 0) sb1.append(\" \");\n                sb1.append(x);\n            }\n            System.out.println(sb1.toString());\n            \n            StringBuilder sb2 = new StringBuilder();\n            for (int x : odds) {\n                if (sb2.length() > 0) sb2.append(\" \");\n                sb2.append(x);\n            }\n            System.out.println(sb2.toString());\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O2001",
@@ -101,7 +101,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.BufferedReader;\nimport java.io.FileReader;\nimport java.io.IOException;\n\npublic class Main {\n    public static void main(String[] args) {\n        try {\n            BufferedReader br = new BufferedReader(new FileReader(\"DATA.in\"));\n            String line;\n            while ((line = br.readLine()) != null) {\n                System.out.println(line);\n            }\n            br.close();\n        } catch (IOException e) {\n            // Handle exception if needed\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O2002",
@@ -111,7 +111,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        long totalSum = 0;\n        try {\n            Scanner scanner = new Scanner(new File(\"DATA.in\"));\n            while (scanner.hasNext()) {\n                if (scanner.hasNextInt()) {\n                    long val = scanner.nextLong();\n                    // Kiểm tra xem có nằm trong khoảng giá trị của kiểu int hay không\n                    if (val >= Integer.MIN_VALUE && val <= Integer.MAX_VALUE) {\n                        totalSum += val;\n                    }\n                } else {\n                    String token = scanner.next();\n                    // Thử parse token dưới dạng số nguyên (long để tránh tràn khi check khoảng int)\n                    try {\n                        long val = Long.parseLong(token);\n                        if (val >= Integer.MIN_VALUE && val <= Integer.MAX_VALUE) {\n                            totalSum += val;\n                        }\n                    } catch (NumberFormatException e) {\n                        // Không phải số hợp lệ thì bỏ qua\n                    }\n                }\n            }\n            scanner.close();\n        } catch (FileNotFoundException e) {\n            // Không tìm thấy tệp DATA.in\n        }\n        System.out.println(totalSum);\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O2003",
@@ -121,7 +121,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        TreeMap<Integer, Integer> map = new TreeMap<Integer, Integer>();\n        try {\n            Scanner sc = new Scanner(new File(\"DATA.in\"));\n            while (sc.hasNextInt()) {\n                int val = sc.nextInt();\n                if (map.containsKey(val)) {\n                    map.put(val, map.get(val) + 1);\n                } else {\n                    map.put(val, 1);\n                }\n            }\n            sc.close();\n        } catch (FileNotFoundException e) {\n            // Do nothing\n        }\n\n        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {\n            System.out.println(entry.getKey() + \" \" + entry.getValue());\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O2004",
@@ -131,7 +131,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        try {\n            DataInputStream dis = new DataInputStream(new FileInputStream(\"DATA.IN\"));\n            int[] count = new int[1000];\n            \n            // Đề bài mô tả file nhị phân chứa đúng 100000 số nguyên dương, giá trị nhỏ hơn 1000.\n            // Tùy thuộc vào cách ghi file nhị phân (có thể là DataInputStream đọc int 4 bytes hoặc ObjectInputStream),\n            // thông thường với các bài dạng này trong PTIT, file nhị phân được ghi bằng DataOutputStream hoặc ObjectOutputStream.\n            // Thường là mảng các số nguyên (int) hoặc Integer. \n            // Nếu đọc bằng DataInputStream mà lỗi EOF, ta có thể bắt ngoại lệ.\n            // Hãy thử đọc dưới dạng int (4 bytes) hoặc Integer qua ObjectInputStream nếu là đối tượng.\n            // Đa số các bài PTIT \"file nhị phân ... chứa các số nguyên\" đọc bằng DataInputStream, \n            // mỗi số là 4 bytes (int). Tổng số lượng là 100000 số.\n            \n            int totalNumbers = 100000;\n            for (int i = 0; i < totalNumbers; i++) {\n                int val = dis.readInt();\n                if (val >= 0 && val < 1000) {\n                    count[val]++;\n                }\n            }\n            dis.close();\n            \n            for (int i = 0; i < 1000; i++) {\n                if (count[i] > 0) {\n                    System.out.println(i + \" \" + count[i]);\n                }\n            }\n        } catch (Exception e) {\n            // Phòng hờ nếu đọc bằng ObjectInputStream hoặc kiểu khác, \n            // nhưng chuẩn nhất cho DataInputStream đọc 100000 số int là đây.\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
     },
     {
       "code": "O2005",
@@ -141,7 +141,17 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    private static final int MAX = 10000;\n\n    public static void main(String[] args) {\n        try {\n            ObjectInputStream ois = new ObjectInputStream(new BufferedInputStream(new FileInputStream(\"SONGUYEN.in\")));\n            @SuppressWarnings(\"unchecked\")\n            ArrayList<Integer> list = (ArrayList<Integer>) ois.readObject();\n            ois.close();\n\n            boolean[] isPrime = new boolean[MAX];\n            Arrays.fill(isPrime, true);\n            isPrime[0] = false;\n            if (MAX > 1) isPrime[1] = false;\n            for (int p = 2; p * p < MAX; p++) {\n                if (isPrime[p]) {\n                    for (int i = p * p; i < MAX; i += p) {\n                        isPrime[i] = false;\n                    }\n                }\n            }\n\n            int[] count = new int[MAX];\n            for (Integer num : list) {\n                if (num != null && num >= 0 && num < MAX) {\n                    if (isPrime[num]) {\n                        count[num]++;\n                    }\n                }\n            }\n\n            StringBuilder sb = new StringBuilder();\n            for (int i = 0; i < MAX; i++) {\n                if (count[i] > 0) {\n                    sb.append(i).append(\" \").append(count[i]).append(\"\\n\");\n                }\n            }\n\n            System.out.print(sb.toString());\n\n        } catch (Exception e) {\n            // ignore\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:56:26Z"
+      "updated_at": "2027-01-01T08:57:39Z"
+    },
+    {
+      "code": "O2006",
+      "title": "Học viện Công nghệ Bưu chính Viễn thông",
+      "language": "Java",
+      "lang_key": "java",
+      "filename": "Main.java",
+      "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        int MAX = 10005;\n        boolean[] isPrime = new boolean[MAX];\n        Arrays.fill(isPrime, true);\n        isPrime[0] = false;\n        isPrime[1] = false;\n        for (int p = 2; p * p < MAX; p++) {\n            if (isPrime[p]) {\n                for (int i = p * p; i < MAX; i += p) {\n                    isPrime[i] = false;\n                }\n            }\n        }\n\n        int[] count1 = new int[MAX];\n        int[] count2 = new int[MAX];\n\n        try {\n            ObjectInputStream ois1 = new ObjectInputStream(new BufferedInputStream(new FileInputStream(\"DATA1.in\")));\n            @SuppressWarnings(\"unchecked\")\n            ArrayList<Integer> list1 = (ArrayList<Integer>) ois1.readObject();\n            ois1.close();\n            for (int x : list1) {\n                if (x >= 0 && x < MAX) {\n                    count1[x]++;\n                }\n            }\n        } catch (Exception e) {\n            // Ignore if file doesn't exist\n        }\n\n        try {\n            ObjectInputStream ois2 = new ObjectInputStream(new BufferedInputStream(new FileInputStream(\"DATA2.in\")));\n            @SuppressWarnings(\"unchecked\")\n            ArrayList<Integer> list2 = (ArrayList<Integer>) ois2.readObject();\n            ois2.close();\n            for (int x : list2) {\n                if (x >= 0 && x < MAX) {\n                    count2[x]++;\n                }\n            }\n        } catch (Exception e) {\n            // Ignore if file doesn't exist\n        }\n\n        StringBuilder sb = new StringBuilder();\n        for (int i = 2; i < MAX; i++) {\n            if (isPrime[i] && count1[i] > 0 && count2[i] > 0) {\n                sb.append(i).append(\" \").append(count1[i]).append(\" \").append(count2[i]).append(\"\\n\");\n            }\n        }\n        System.out.print(sb.toString());\n    }\n}\n",
+      "verdict": "AC",
+      "updated_at": "2027-01-01T08:57:38Z"
     }
   ]
 }
