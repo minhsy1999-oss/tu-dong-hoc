@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-01T08:09:58Z",
-  "count": 80,
+  "updated_at": "2027-01-01T08:10:01Z",
+  "count": 160,
   "entries": [
     {
       "host": "",
@@ -880,6 +880,886 @@
       "question": "Câu hỏi Tại sao nên dùng Tìm kiếm bằng Giọng nói?",
       "answers": [
         "Vì nó giúp những người mắt kém hoặc thao tác tay chậm có thể tìm kiếm dễ dàng hơn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "451993",
+      "question": "Câu hỏi \"Quy tắc 3 Soi\" để kiểm chứng thông tin gồm những gì?",
+      "answers": [
+        "Soi Nguồn, Soi Thời gian, Soi Chéo (đối chiếu)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "ab5606",
+      "question": "Câu hỏi Hành động nào sau đây giúp bảo vệ thông tin cá nhân?",
+      "answers": [
+        "Không đăng tải giấy tờ tùy thân, số điện thoại, địa chỉ nhà cụ thể lên mạng xã hội."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "85da2b",
+      "question": "Câu hỏi Mục tiêu chính của bài học này là gì?",
+      "answers": [
+        "Giúp mọi người biết cách tìm kiếm thông tin hữu ích và tự bảo vệ mình trước tin giả, lừa đảo."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "3743fe",
+      "question": "Câu hỏi Để gửi ảnh giấy tờ quan trọng qua Zalo cho rõ nét, mọi người cần chọn chế độ nào?",
+      "answers": [
+        "Chọn chế độ HD."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "a172b9",
+      "question": "Câu hỏi Ứng dụng VNeID do cơ quan nào phát hành và quản lý?",
+      "answers": [
+        "Bộ Công an."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "511410",
+      "question": "Câu hỏi Tài khoản VNeID mức độ 2 có giá trị tương đương với giấy tờ gì?",
+      "answers": [
+        "Thẻ Căn cước công dân gắn chip."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "bf0267",
+      "question": "Câu hỏi Khi muốn thông báo cho cả tổ dân phố về lịch dọn vệ sinh, cách nào nhanh nhất trên Zalo?",
+      "answers": [
+        "Nhắn vào \"Nhóm Zalo Tổ dân phố\"."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "377b37",
+      "question": "Câu hỏi Cơ quan Công an có bao giờ gọi điện yêu cầu người dân chuyển tiền để \"điều tra\" không?",
+      "answers": [
+        "Không bao giờ. Đây là dấu hiệu lừa đảo."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "819e53",
+      "question": "Câu hỏi Khi nhận được tin nhắn của con gái trên Facebook nhờ chuyển tiền gấp vào tài khoản tên người lạ, mọi người nên làm gì?",
+      "answers": [
+        "Gọi điện thoại trực tiếp (số di động) cho con để xác nhận xem có đúng không."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "4096d9",
+      "question": "Câu hỏi \"Ghim tin nhắn\" trong nhóm Zalo có tác dụng gì?",
+      "answers": [
+        "Đưa tin nhắn quan trọng lên đầu nhóm để ai vào cũng thấy ngay."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "8dc91f",
+      "question": "Câu hỏi Khi sử dụng mạng xã hội, hành động viết hoa toàn bộ câu (VÍ DỤ NHƯ THẾ NÀY) thường được hiểu là gì?",
+      "answers": [
+        "Đang hét lớn hoặc tức giận (thiếu lịch sự)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "bdd29a",
+      "question": "Câu hỏi Để đăng nhập vào Cổng Dịch vụ công Quốc gia, mọi người thường dùng tài khoản nào?",
+      "answers": [
+        "Tài khoản VNeID (Định danh điện tử)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "048090",
+      "question": "Câu hỏi Lợi ích chính của việc nộp hồ sơ trực tuyến (online) là gì?",
+      "answers": [
+        "Tiết kiệm thời gian, công sức đi lại, có thể làm tại nhà bất cứ lúc nào."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "b6b8ac",
+      "question": "Câu hỏi \"Deepfake\" trong lừa đảo trực tuyến nghĩa là gì?",
+      "answers": [
+        "Công nghệ dùng AI để giả mạo khuôn mặt và giọng nói của người khác trong video call."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "19090f",
+      "question": "Câu hỏi Khi muốn đi khám bệnh BHYT nhưng quên mang thẻ giấy, mọi người có thể dùng ứng dụng nào thay thế?",
+      "answers": [
+        "VNeID (phần Ví giấy tờ)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "8195c5",
+      "question": "Câu hỏi Đâu là dấu hiệu của chiêu trò lừa đảo \"Việc nhẹ lương cao\"?",
+      "answers": [
+        "Mời chào làm việc online tại nhà, chỉ cần chốt đơn/xem video mà thu nhập hàng chục triệu đồng/tháng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "5a8949",
+      "question": "Câu hỏi Tính năng \"Bình chọn\" trong nhóm Zalo dùng để làm gì?",
+      "answers": [
+        "Để lấy ý kiến thống nhất của mọi người về một vấn đề nào đó một cách nhanh gọn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "b24e48",
+      "question": "Câu hỏi Nếu nghi ngờ mình vừa bị lừa chuyển tiền cho kẻ gian, việc đầu tiên cần làm là gì?",
+      "answers": [
+        "Gọi điện báo ngay cho Ngân hàng để khóa tài khoản và báo Công an."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "08762e",
+      "question": "Câu hỏi Mọi người có nên cho người lạ mượn điện thoại và cung cấp mật khẩu mở máy không?",
+      "answers": [
+        "Không, vì họ có thể đánh cắp thông tin cá nhân, tài khoản ngân hàng trong máy."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "6445f9",
+      "question": "Câu hỏi Khi tham gia nhóm Zalo xóm, mọi người có nên gửi những hình ảnh, video không lành mạnh hoặc tin đồn thất thiệt vào nhóm không?",
+      "answers": [
+        "Không, vì vi phạm quy tắc ứng xử và có thể vi phạm pháp luật."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "609287",
+      "question": "Câu hỏi Để bảo vệ tài khoản Zalo/Facebook không bị hack, mọi người nên làm gì?",
+      "answers": [
+        "Bật xác thực 2 lớp (2FA) và không bấm vào link lạ."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "331658",
+      "question": "Câu hỏi Cổng Dịch vụ công Quốc gia có địa chỉ trang web là gì?",
+      "answers": [
+        "dichvucong.gov.vn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "d813fe",
+      "question": "Câu hỏi Mục tiêu của việc học bài này là gì?",
+      "answers": [
+        "Để biết cách giao tiếp an toàn, hiệu quả trên mạng và sử dụng được các tiện ích của nhà nước."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "ce2dff",
+      "question": "Tiêu chí vàng cần kiểm tra trước khi đăng sản phẩm do AI tạo ra là?",
+      "answers": [
+        "Tất cả các ý trên đều đúng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "50548b",
+      "question": "Câu hỏi Khái niệm \"Sáng tạo nội dung số\" đề cập đến việc tạo ra loại nội dung nào?",
+      "answers": [
+        "Nội dung được tạo, chỉnh sửa và phân phối bằng các công cụ kỹ thuật số"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "647889",
+      "question": "Câu hỏi Thuật ngữ nào chỉ quyền pháp lý bảo vệ các tác phẩm gốc của tác giả?",
+      "answers": [
+        "Sở hữu trí tuệ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "4ab117",
+      "question": "Câu hỏi Khi tạo nội dung số, bước nào là quan trọng nhất để tránh vi phạm pháp luật?",
+      "answers": [
+        "Đánh giá và kiểm duyệt nội dung số, đặc biệt về bản quyền"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "6d12ad",
+      "question": "Câu hỏi Việc \"Ghi nguồn, trích dẫn\" nội dung do AI tạo ra thuộc lĩnh vực nào?",
+      "answers": [
+        "Bản quyền và sở hữu trí tuệ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "d1df71",
+      "question": "Câu hỏi Khi một tài liệu được bảo vệ bởi Bản quyền, điều gì KHÔNG được phép làm nếu chưa có sự cho phép?",
+      "answers": [
+        "Sao chép, phân phối hoặc sửa đổi tác phẩm"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "4738c9",
+      "question": "Câu hỏi Các công cụ tự động hóa phổ biến thường bao gồm chức năng nào sau đây?",
+      "answers": [
+        "Lập lịch, gửi email tự động, quản lý tệp trên Google Drive"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "0a27cf",
+      "question": "Câu hỏi Khi sử dụng AI để tạo nội dung, điều gì là bắt buộc để đảm bảo tính minh bạch?",
+      "answers": [
+        "Ghi rõ nguồn gốc và mức độ tham gia của AI trong quá trình tạo nội dung"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "d4913c",
+      "question": "Câu hỏi Yếu tố nào đóng vai trò quan trọng nhất trong việc Đánh giá và Kiểm duyệt nội dung số?",
+      "answers": [
+        "Tính chính xác, đạo đức, và tuân thủ luật pháp (bản quyền)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "0f1b10",
+      "question": "Câu hỏi Việc Tự động hóa công việc hàng ngày giúp tiết kiệm yếu tố nào sau đây?",
+      "answers": [
+        "Thời gian và công sức lao động thủ công"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "5f1d94",
+      "question": "Câu hỏi Mục đích của việc sử dụng AI để tóm tắt một văn bản dài là gì?",
+      "answers": [
+        "Tự động hóa quá trình chắt lọc thông tin cốt lõi"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "a8ea7a",
+      "question": "Câu hỏi Tại sao việc \"Ghi nguồn, trích dẫn\" là cần thiết khi sử dụng nội dung do AI tạo ra?",
+      "answers": [
+        "Để đảm bảo tính minh bạch, tôn trọng bản quyền của dữ liệu đầu vào mà AI đã sử dụng, và khẳng định trách nhiệm nội dung là của người dùng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "3b38af",
+      "question": "Câu hỏi Việc \"Đánh giá và kiểm duyệt\" nội dung số trước khi xuất bản thể hiện trách nhiệm nào của người sáng tạo?",
+      "answers": [
+        "Trách nhiệm xã hội, pháp lý và đạo đức đối với thông tin được công bố (tính chính xác, không vi phạm bản quyền)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "a3baf9",
+      "question": "Câu hỏi Khi kết hợp các công cụ tự động hóa, người dùng cần lưu ý điều gì về tính tương thích?",
+      "answers": [
+        "Cần đảm bảo các công cụ có thể giao tiếp, trao đổi dữ liệu và kích hoạt hành động lẫn nhau để tạo thành một quy trình liền mạch"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "039f84",
+      "question": "Câu hỏi Việc sử dụng AI để tóm tắt hoặc tạo bản nháp văn bản giúp gì cho quá trình soạn thảo và chỉnh sửa báo cáo?",
+      "answers": [
+        "Tăng tốc độ tạo bản nháp đầu tiên và giúp người dùng nhanh chóng có được khung sườn để phát triển nội dung chi tiết"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "8965c2",
+      "question": "Câu hỏi Điều gì sẽ xảy ra nếu người dùng cố tình sao chép và phân phối tác phẩm có bản quyền mà không xin phép?",
+      "answers": [
+        "Có thể dẫn đến các hậu quả pháp lý như phạt tiền hoặc kiện tụng về vi phạm bản quyền"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "5d810e",
+      "question": "Câu hỏi Tình huống: Bạn đang làm việc trong khu vườn và phát hiện một loại sâu bệnh lạ chưa từng thấy. Công cụ nào và thao tác nào là nhanh nhất?",
+      "answers": [
+        "Mở Google Lens, chụp ảnh con sâu bệnh, và để Lens tự động tìm kiếm thông tin"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "cf0b9d",
+      "question": "Câu hỏi Tình huống: Bạn tạo một bài viết bằng cách tham khảo 5 nguồn và sử dụng AI viết lại một số đoạn văn. Bước cuối cùng cần làm để tuân thủ quy định về Bản quyền là gì?",
+      "answers": [
+        "Bổ sung danh sách các nguồn đã tham khảo và ghi chú rõ ràng về mức độ sử dụng AI vào cuối bài viết"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "decebe",
+      "question": "Câu hỏi Tình huống: Bạn tìm thấy một hướng dẫn sử dụng máy móc bằng tiếng nước ngoài. Bạn nên áp dụng công cụ nào để giải quyết nhanh nhất?",
+      "answers": [
+        "Sử dụng tính năng dịch thuật bằng camera của Google Lens"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "953652",
+      "question": "Câu hỏi Tình huống: Bạn cần tạo bài thuyết trình từ nhiều dữ liệu thô nhưng có ít thời gian. Bạn nên sử dụng AI như thế nào?",
+      "answers": [
+        "Đề nghị AI tạo một bài thuyết trình hoàn chỉnh từ dữ liệu thô, sau đó bạn chỉ cần kiểm tra, chỉnh sửa, và kiểm duyệt lại"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "41d7e0",
+      "question": "Câu hỏi Tình huống: Bạn muốn kiểm tra xem ý tưởng logo thương hiệu của mình có vô tình giống logo đã đăng ký bản quyền không. Bạn nên làm gì đầu tiên?",
+      "answers": [
+        "Thực hiện tìm kiếm thông tin bằng hình ảnh (ví dụ: qua Google Lens hoặc công cụ tìm kiếm hình ảnh khác) để kiểm tra các logo tương tự đã tồn tại"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "fed64d",
+      "question": "Để bảo vệ thị lực và cột sống cổ khi sử dụng điện thoại thông minh, sự kết hợp nào sau đây về khoảng cách và tư thế là chuẩn xác nhất?",
+      "answers": [
+        "Giữ khoảng cách 30 - 40 cm từ mắt đến màn hình và nâng điện thoại lên ngang tầm mắt."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "0065f6",
+      "question": "Dựa vào các \"Biện pháp xanh\" trong kỷ nguyên công nghệ, hành động nào dưới đây KHÔNG PHẢI là hành động của một công dân số có trách nhiệm với môi trường?",
+      "answers": [
+        "Thường xuyên nâng cấp và thay mới thiết bị điện tử ngay khi có mẫu mới ra mắt để theo kịp xu hướng công nghệ."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "aec4b3",
+      "question": "Câu hỏi Mật khẩu tài khoản ngân hàng hoặc Zalo của bạn nên có tối thiểu bao nhiêu ký tự để được coi là an toàn?",
+      "answers": [
+        "8 ký tự"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "1ff2c0",
+      "question": "Câu hỏi \"Thông tin cá nhân\" của bạn bao gồm những gì?",
+      "answers": [
+        "Tên tuổi, số điện thoại, số CCCD, địa chỉ nhà"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "f228ad",
+      "question": "Câu hỏi Khi mua điện thoại mới về dùng, bạn nên làm gì đầu tiên để bảo vệ điện thoại khỏi người lạ?",
+      "answers": [
+        "Cài đặt mật khẩu hoặc vân tay để mở máy"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "71ace6",
+      "question": "Câu hỏi Khi nhận được tin nhắn từ Zalo yêu cầu bạn gửi gấp mã OTP, bạn nên làm gì?",
+      "answers": [
+        "Tuyệt đối không gửi cho bất cứ ai, vì mã OTP dùng để xác nhận giao dịch"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "e1496a",
+      "question": "Câu hỏi Việc sử dụng \"Xác minh hai bước\" (MFA) có lợi ích gì?",
+      "answers": [
+        "Dù bị lộ mật khẩu, kẻ xấu vẫn cần thêm một mã xác nhận nữa (thường qua tin nhắn) để vào tài khoản của bạn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "898742",
+      "question": "Câu hỏi Dữ liệu cá nhân có giá trị không?",
+      "answers": [
+        "Có, vì kẻ xấu có thể dùng để vay tiền hoặc lừa đảo bạn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "2db40b",
+      "question": "Câu hỏi Khi dùng Wi-Fi miễn phí ở nơi công cộng, bạn có nên truy cập vào ứng dụng ngân hàng không?",
+      "answers": [
+        "Tuyệt đối không nên, vì Wi-Fi công cộng rất dễ bị kẻ xấu theo dõi, đánh cắp thông tin"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "dfeb08",
+      "question": "Câu hỏi Khi nhìn màn hình điện thoại, bạn nên giữ khoảng cách khoảng bao nhiêu để bảo vệ mắt?",
+      "answers": [
+        "Khoảng 30 – 40 cm"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "7e35c0",
+      "question": "Câu hỏi Để tránh bị kẻ xấu lấy cắp thông tin đăng nhập trên máy tính công cộng, bạn nên làm gì sau khi dùng xong?",
+      "answers": [
+        "Bấm nút \"Đăng xuất\" (Log out) khỏi tất cả các tài khoản"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "04ff74",
+      "question": "Câu hỏi Bạn nên đặt mật khẩu cho mỗi ứng dụng quan trọng như thế nào?",
+      "answers": [
+        "Dùng các mật khẩu khác nhau cho mỗi ứng dụng riêng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "b386fb",
+      "question": "Câu hỏi Tại sao việc dùng mật khẩu khác nhau cho tài khoản ngân hàng và Zalo/Facebook lại rất quan trọng?",
+      "answers": [
+        "Nếu một tài khoản (ví dụ Zalo) bị lộ, kẻ xấu sẽ không thể dùng mật khẩu đó để truy cập tài khoản ngân hàng của bạn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "dbaf28",
+      "question": "Câu hỏi Khi bạn không cập nhật phần mềm điện thoại/ứng dụng theo thông báo, chuyện gì có thể xảy ra?",
+      "answers": [
+        "Điện thoại/ứng dụng có thể bị lỗ hổng bảo mật, tạo điều kiện cho virus và kẻ xấu tấn công"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "6963f5",
+      "question": "Câu hỏi Việc bật Xác minh hai bước (2FA) có ý nghĩa gì khi bạn đang ở nơi công cộng và muốn đăng nhập vào Zalo?",
+      "answers": [
+        "Dù có người nhìn thấy mật khẩu của bạn, họ vẫn cần chiếc điện thoại của bạn để nhận mã xác nhận thứ hai"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "0f0dbc",
+      "question": "Câu hỏi Nếu một trang web yêu cầu bạn cung cấp quá nhiều thông tin (số CCCD, thu nhập, nơi làm việc) chỉ để tải một cuốn sách miễn phí, bạn nên hiểu điều gì?",
+      "answers": [
+        "Trang web đó có khả năng đang thu thập thông tin nhạy cảm của bạn quá mức cần thiết để lạm dụng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "81daac",
+      "question": "Câu hỏi Khi thấy máy tính hoặc điện thoại tự nhiên chạy chậm, xuất hiện quảng cáo lạ, hoặc có phần mềm lạ, bạn nên hiểu điều gì?",
+      "answers": [
+        "Có thể máy đã bị nhiễm phần mềm độc hại (Malware)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "a3439f",
+      "question": "Câu hỏi Tình huống: Bạn nhận được cuộc gọi từ số lạ, người gọi tự xưng là công an và yêu cầu chuyển tiền để \"chứng minh sự trong sạch\". Bạn nên làm gì?",
+      "answers": [
+        "Tuyệt đối không chuyển tiền và cúp máy, sau đó gọi điện báo cáo cho công an xã/phường gần nhất"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "161f56",
+      "question": "Câu hỏi Tình huống: Bạn nhận được tin nhắn Zalo từ người lạ tự xưng là con/cháu, đang gặp tai nạn và cần chuyển tiền gấp. Bạn nên làm gì?",
+      "answers": [
+        "Gọi điện thoại trực tiếp bằng số điện thoại cũ của con/cháu để xác minh thông tin"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "9c6f0a",
+      "question": "Câu hỏi Tình huống: Bạn đang xem YouTube, video yêu cầu \"Tải ngay ứng dụng này để xem phần tiếp theo\". Bạn nên làm gì?",
+      "answers": [
+        "Tuyệt đối không tải, chỉ tải ứng dụng từ các chợ ứng dụng chính thức (Google Play, App Store)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "f75b0a",
+      "question": "Câu hỏi Tình huống: Bạn muốn mua hàng trên mạng và trang web yêu cầu nhập thông tin thẻ ngân hàng. Bạn sẽ kiểm tra điều gì đầu tiên?",
+      "answers": [
+        "Kiểm tra xem địa chỉ trang web có bắt đầu bằng https:// và có biểu tượng ổ khóa hay không"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "e15bed",
+      "question": "Câu hỏi Tình huống: Bạn muốn cài đặt một ứng dụng hữu ích do bạn bè giới thiệu. Bạn nên tìm kiếm ở đâu để đảm bảo an toàn?",
+      "answers": [
+        "Tìm kiếm ứng dụng đó trên chợ ứng dụng chính thức của điện thoại (Google Play hoặc App Store)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "28f607",
+      "question": "Trong quy trình 5 bước xử lý sự cố kỹ thuật cơ bản, bước nào được coi là \"giải pháp 80%\" giúp khắc phục nhanh các lỗi thông thường?",
+      "answers": [
+        "Khởi động lại thiết bị (Restart)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "41a1de",
+      "question": "Nguyên nhân phổ biến nhất khiến kết nối Internet bị chậm hoặc chập chờn thường là do đâu?",
+      "answers": [
+        "Khoảng cách tới điểm phát Wi-Fi quá xa hoặc có quá nhiều người truy cập cùng lúc."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "6a34fd",
+      "question": "Để nhận được sự hỗ trợ chính xác nhất từ các công cụ AI (như Gemini, ChatGPT) khi gặp lỗi máy tính, người dùng cần làm gì?",
+      "answers": [
+        "Cung cấp bối cảnh chi tiết, mô tả hiện tượng và cung cấp mã lỗi (nếu có)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "2fea09",
+      "question": "Câu hỏi Khi thiết bị số chạy chậm, dấu hiệu phổ biến nhất mà người dùng nhận thấy là gì?",
+      "answers": [
+        "Ứng dụng phản hồi chậm, hoặc bị đứng yên không phản hồi (treo)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "8702f2",
+      "question": "Câu hỏi Nếu điện thoại không kết nối được Wi-Fi, bước kiểm tra đơn giản đầu tiên là gì?",
+      "answers": [
+        "Tắt và bật lại kết nối Wi-Fi trên điện thoại."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "652bfc",
+      "question": "Câu hỏi Công cụ tìm kiếm phổ biến nào được khuyến khích sử dụng để tra cứu cách tự sửa lỗi kỹ thuật?",
+      "answers": [
+        "Google"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "c5f99e",
+      "question": "Câu hỏi Trong các vấn đề kỹ thuật cơ bản, \"Pin nhanh hết\" thuộc nhóm vấn đề nào?",
+      "answers": [
+        "Vấn đề về phần cứng và hiệu năng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "d87e41",
+      "question": "Câu hỏi Việc gỡ bỏ các ứng dụng không cần thiết trên điện thoại giúp giải quyết vấn đề gì?",
+      "answers": [
+        "Giảm dung lượng lưu trữ bị chiếm dụng, giúp thiết bị hoạt động nhanh hơn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "6d0e30",
+      "question": "Câu hỏi Khi tìm kiếm cách sửa lỗi kỹ thuật trên Google, nên dùng từ khóa như thế nào để có kết quả tốt nhất?",
+      "answers": [
+        "Mô tả ngắn gọn, chính xác về sự cố và tên thiết bị/ứng dụng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "3ca15a",
+      "question": "Câu hỏi Tiêu chí \"Dễ sử dụng\" khi lựa chọn ứng dụng có nghĩa là gì?",
+      "answers": [
+        "Giao diện đơn giản, dễ thao tác, phù hợp với người lớn tuổi hoặc trình độ văn hóa thấp."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "7b1c40",
+      "question": "Câu hỏi Khởi động lại thiết bị (Restart) có tác dụng gì trong việc xử lý sự cố kỹ thuật?",
+      "answers": [
+        "Đóng tất cả các chương trình đang chạy ngầm và làm mới hệ thống."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "65a4d1",
+      "question": "Câu hỏi Khi điện thoại bị nóng bất thường, nguyên nhân thường gặp nhất là gì?",
+      "answers": [
+        "Thiết bị đang chạy quá nhiều ứng dụng nặng hoặc sạc pin trong khi sử dụng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "14a14b",
+      "question": "Câu hỏi Thao tác nào giúp tiết kiệm pin cho điện thoại?",
+      "answers": [
+        "Tắt các kết nối (Wi-Fi, Bluetooth) và ứng dụng chạy ngầm khi không dùng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "a2d56c",
+      "question": "Câu hỏi Tại sao khi điện thoại bị nóng, không nên tiếp tục sử dụng ứng dụng nặng hoặc cắm sạc?",
+      "answers": [
+        "Vì nhiệt độ cao có thể làm hỏng pin và các linh kiện bên trong thiết bị."
       ],
       "select_all": false
     }
