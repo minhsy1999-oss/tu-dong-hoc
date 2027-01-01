@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-01T08:10:04Z",
-  "count": 240,
+  "updated_at": "2027-01-01T08:10:06Z",
+  "count": 320,
   "entries": [
     {
       "host": "",
@@ -2649,6 +2649,890 @@
       "question": "Multiple Choice Khi nào nên sử dụng công cụ tự động hóa?",
       "answers": [
         "Khi công việc có tính lặp lại"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "8cd0f2",
+      "question": "Multiple Choice Mục tiêu của việc sáng tạo nội dung số trong doanh nghiệp là gì?",
+      "answers": [
+        "Truyền thông nội bộ và quảng bá sản phẩm hiệu quả"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "5ff945",
+      "question": "Multiple Choice Nếu bạn cần tạo slide giới thiệu sản phẩm có hình minh họa, công cụ phù hợp là:",
+      "answers": [
+        "PowerPoint hoặc Canva"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "de7213",
+      "question": "Multiple Choice Bạn cần tóm tắt báo cáo kỹ thuật dài 10 trang để trình bày, nên:",
+      "answers": [
+        "Dán nội dung vào ChatGPT và yêu cầu tóm tắt"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "62eaa6",
+      "question": "Multiple Choice Khi thấy đồng nghiệp chia sẻ ảnh có bản quyền chưa được phép, bạn nên:",
+      "answers": [
+        "Nhắc nhở họ về quy định bản quyền"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "772613",
+      "question": "Multiple Choice Để tự động gửi email nhắc nhở công việc, bạn có thể dùng:",
+      "answers": [
+        "Power Automate hoặc Google Sheets (trigger)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "aefc87",
+      "question": "Multiple Choice Bạn cần tạo tài liệu hướng dẫn nội bộ đơn giản, bạn nên:",
+      "answers": [
+        "Dùng Word hoặc Canva, kết hợp hình ảnh và mô tả thao tác"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c34ef8",
+      "question": "Multiple Choice Một mật khẩu mạnh cần",
+      "answers": [
+        "Tối thiểu 8 ký tự, kết hợp chữ hoa, chữ thường, số, ký tự đặc biệt."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "96a458",
+      "question": "Multiple Choice Dữ liệu trong doanh nghiệp được phân loại thành: (Slide 11)",
+      "answers": [
+        "Dữ liệu công khai.",
+        "Dữ liệu nội bộ.",
+        "Dữ liệu bí mật.",
+        "Dữ liệu cá nhân."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "8c9abb",
+      "question": "Multiple Choice Hành động nào giúp bảo vệ thiết bị cá nhân an toàn?",
+      "answers": [
+        "Đặt mã PIN hoặc vân tay"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "d131fb",
+      "question": "Multiple Choice Mã OTP dùng để:",
+      "answers": [
+        "Xác minh danh tính khi đăng nhập"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "9e21de",
+      "question": "Multiple Choice Khi nhận được tin nhắn yêu cầu cung cấp OTP, bạn nên:",
+      "answers": [
+        "Tuyệt đối không chia sẻ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "56086f",
+      "question": "Multiple Choice Vì sao không nên cài ứng dụng không rõ nguồn gốc?",
+      "answers": [
+        "Có thể chứa mã độc, phần mềm gián điệp"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "abf01e",
+      "question": "Multiple Choice Khi sử dụng Wi-Fi công cộng, nên:",
+      "answers": [
+        "Không đăng nhập tài khoản cá nhân"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "89d984",
+      "question": "Multiple Choice Thông tin nào KHÔNG nên chia sẻ trên mạng?",
+      "answers": [
+        "Căn cước công dân"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "d4e9e0",
+      "question": "Multiple Choice Dấu hiệu nào cho thấy email giả mạo?",
+      "answers": [
+        "Địa chỉ lạ, yêu cầu cung cấp thông tin cá nhân"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "f1f27d",
+      "question": "Multiple Choice Quy tắc \"20-20-20\" giúp bảo vệ:",
+      "answers": [
+        "Mắt và sức khỏe thị giác"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "ec8048",
+      "question": "Multiple Choice Rác thải điện tử gây hại vì:",
+      "answers": [
+        "Chứa kim loại nặng và hóa chất độc hại"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "3002e5",
+      "question": "Theo nội dung bài học, định nghĩa nào sau đây phản ánh đúng nhất về bản chất của chuyển đổi số?",
+      "answers": [
+        "Là quá trình ứng dụng công nghệ số vào mọi mặt đời sống xã hội, thay thế vận hành thủ công bằng vận hành trên môi trường điện tử nhằm tạo ra giá trị mới với năng suất vượt trội."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "76391c",
+      "question": "Trong bài học, yếu tố nào được nhấn mạnh là \"Kim chỉ nam\" cho lộ trình xây dựng Chính phủ số tại Việt Nam?",
+      "answers": [
+        "Các văn bản chiến lược và pháp lý như Nghị quyết 52-NQ/TW và Quyết định 749/QĐ-TTg."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "9d1ef4",
+      "question": "Add the question text, or prompt, here. This text is required. Multiple Choice You can use this template as a guide to the simple editor markdown and OLX markup to use for multiple choice problems. Edit this component to replace this template with your own assessment.",
+      "answers": [
+        "the correct answer"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "753b56",
+      "question": "Thứ tự nào là đúng cho quy trình cơ bản để kiểm chứng và xác thực thông tin một cách chính xác, hiệu quả trong hoạt động công vụ:",
+      "answers": [
+        "Xác định nguồn gốc, Đối chiếu nội dung, Đánh giá tính hợp lý, Xác minh đa nguồn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "d03e84",
+      "question": "Trong các quy tắc vàng để quản lý dữ liệu số trong cơ quan nhà nước, việc phân loại dữ liệu theo cấp độ được chia làm mấy cấp?",
+      "answers": [
+        "Chia theo 3 cấp độ: dự liệu công khai, dữ liệu nội bộ, dữ liệu mật"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "493f27",
+      "question": "Câu hỏi Trang nào dưới đây là nguồn chính thức để tra cứu dữ liệu mở?",
+      "answers": [
+        "data.gov.vn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "cdea6e",
+      "question": "'Câu hỏi' Lệnh tìm kiếm nào chính xác để tìm văn bản định dạng PDF về tài chính công?",
+      "answers": [
+        "tài chính công filetype:pdf"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "83b42b",
+      "question": "Câu hỏi Thông tin nào sau đây là không chính xác?",
+      "answers": [
+        "Mọi văn bản hành chính đều có thể chia sẻ qua mạng xã hội."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "e340e5",
+      "question": "Câu hỏi Nguồn dữ liệu nào được coi là chính thống nhất trong quản lý nhà nước?",
+      "answers": [
+        "Cổng thông tin điện tử của bộ, ngành."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "04b163",
+      "question": "Câu hỏi Khi tìm kiếm văn bản pháp luật, nên ưu tiên nguồn nào?",
+      "answers": [
+        "Cổng thông tin Bộ Tư pháp hoặc vbpl.vn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "0c3470",
+      "question": "Câu hỏi \"Thông tin sai lệch\" là gì?",
+      "answers": [
+        "Thông tin bị bóp méo, cắt ghép hoặc sai bối cảnh."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "c1aa55",
+      "question": "Câu hỏi Công cụ nào giúp kiểm tra nguồn gốc của hình ảnh trên mạng?",
+      "answers": [
+        "Google Reverse Image"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "113a4e",
+      "question": "Câu hỏi Khi đối chiếu thông tin, bước đầu tiên cần thực hiện là gì?",
+      "answers": [
+        "Kiểm tra nguồn gốc và tính pháp lý của thông tin."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "368bae",
+      "question": "Câu hỏi Dữ liệu \"nội bộ\" là loại dữ liệu:",
+      "answers": [
+        "Chỉ được chia sẻ trong phạm vi cơ quan hoặc nhóm được phân quyền."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "87d34b",
+      "question": "Câu hỏi Việc đặt tên tệp \"Bao_cao_CDS_2025_UBND.docx\" tuân thủ nguyên tắc nào?",
+      "answers": [
+        "Có cấu trúc, phản ánh đúng nội dung và thời điểm."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "7f23cf",
+      "question": "Câu hỏi Một dữ liệu được coi là đáng tin cậy khi nào?",
+      "answers": [
+        "Khi có nguồn gốc rõ ràng, hợp pháp và cập nhật."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "4ef200",
+      "question": "Câu hỏi Khi phát hiện thông tin nghi ngờ sai lệch, cán bộ cần:",
+      "answers": [
+        "Báo cáo cấp có thẩm quyền, không lan truyền thêm."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "64a2f4",
+      "question": "Câu hỏi Công cụ nào sau đây dùng để lưu trữ và chia sẻ dữ liệu trực tuyến an toàn?",
+      "answers": [
+        "Google Drive hoặc OneDrive"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "e6aa74",
+      "question": "Câu hỏi Khi sử dụng Excel trong công vụ, thao tác COUNTIF dùng để:",
+      "answers": [
+        "Đếm số ô thỏa mãn một điều kiện xác định."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "83acf9",
+      "question": "Câu hỏi Mục tiêu chính của việc \"ra quyết định dựa trên dữ liệu\" là gì?",
+      "answers": [
+        "Dựa trên bằng chứng, số liệu khách quan, đáng tin cậy."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "d918bb",
+      "question": "Câu hỏi Công cụ \"Whois\" được sử dụng để:",
+      "answers": [
+        "Xác định chủ sở hữu và ngày đăng ký của tên miền."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "888c71",
+      "question": "Câu hỏi Một thư mục làm việc khoa học cần có đặc điểm gì?",
+      "answers": [
+        "Có cấu trúc theo năm, lĩnh vực, chuyên đề rõ ràng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "5e4519",
+      "question": "Câu hỏi Khi phân quyền chia sẻ tài liệu trên Drive, tùy chọn \"Chỉ xem\" có nghĩa là:",
+      "answers": [
+        "Chỉ có thể đọc nội dung, không được sửa hoặc xóa."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "d04e2a",
+      "question": "Câu hỏi Việc đối chiếu thông tin từ báo mạng với văn bản pháp lý giúp:",
+      "answers": [
+        "Tăng tính thuyết phục của bài viết.",
+        "Đảm bảo sử dụng thông tin đúng, hợp pháp và chính xác."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "6d88b8",
+      "question": "Câu hỏi Vì sao cán bộ, công chức cần tuân thủ quy trình kiểm chứng thông tin?",
+      "answers": [
+        "Để tránh lan truyền thông tin sai lệch và bảo đảm tính minh bạch, chính xác trong công vụ."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "233a48",
+      "question": "Theo nội dung bài học, đâu là 3 trụ cột chính trong Chương trình Chuyển đổi số quốc gia đến năm 2025, định hướng đến năm 2030?",
+      "answers": [
+        "Chính phủ số, Kinh tế số và Xã hội số."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "f7d505",
+      "question": "Trong quá trình chuyển đổi số tại cơ quan nhà nước, yếu tố nào sau đây được coi là \"trung tâm\" của sự phục vụ?",
+      "answers": [
+        "Người dân và doanh nghiệp."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "ad7bea",
+      "question": "Câu hỏi Chữ ký số có giá trị?",
+      "answers": [
+        "Tương đương chữ ký tay"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "584350",
+      "question": "Câu hỏi Trang truy cập Cổng DVC Quốc gia?",
+      "answers": [
+        "dichvucong.gov.vn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "c68c6c",
+      "question": "Câu hỏi Mục đích quy tắc ứng xử mạng của CBCC?",
+      "answers": [
+        "Sử dụng đúng pháp luật và chuẩn mực"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "b26e47",
+      "question": "Câu hỏi Khi cần công khai thông tin rộng rãi nên dùng?",
+      "answers": [
+        "Cổng thông tin cơ quan"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "b2ceb5",
+      "question": "Câu hỏi Khi nhận tài liệu mật cần?",
+      "answers": [
+        "Không phát tán, lưu hệ thống bảo mật"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "1d8288",
+      "question": "Câu hỏi Vì sao không dùng tài khoản cá nhân xử lý công vụ?",
+      "answers": [
+        "Không bảo mật, khó truy cứu"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "43a626",
+      "question": "Câu hỏi Khi hồ sơ xử lý online, người dân theo dõi tiến trình ở đâu?",
+      "answers": [
+        "Cổng DVC"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "6003d2",
+      "question": "Câu hỏi Khi đăng ký tài khoản dịch vụ công cần?",
+      "answers": [
+        "CCCD/định danh"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "36f50c",
+      "question": "Câu hỏi Mã hóa dữ liệu nhằm?",
+      "answers": [
+        "Bảo vệ thông tin"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "17ff49",
+      "question": "Câu hỏi Nếu phát hiện thông tin trái chiều liên quan cơ quan?",
+      "answers": [
+        "Báo cơ quan để xử lý"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "61d816",
+      "question": "Câu hỏi Lợi ích nền tảng dùng chung?",
+      "answers": [
+        "Tiết kiệm, liên thông"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "5b855b",
+      "question": "Câu hỏi Chia sẻ dữ liệu công vụ cần?",
+      "answers": [
+        "Theo nguyên tắc được cấp quyền"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "f4fbc8",
+      "question": "Câu hỏi Chữ ký số đảm bảo yếu tố nào?",
+      "answers": [
+        "Toàn vẹn và xác thực"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "515797",
+      "question": "Câu hỏi MFA gồm?",
+      "answers": [
+        "Mật khẩu + sinh trắc/OTP"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "565bd8",
+      "question": "Câu hỏi Bạn nhận email lạ đòi cung cấp mật khẩu hệ thống?",
+      "answers": [
+        "Bỏ qua hoặc báo IT"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "4a2150",
+      "question": "Theo nội dung bài học, đâu KHÔNG là lợi ích của việc kết hợp dữ liệu từ nhiều nguồn?",
+      "answers": [
+        "Tăng tính bảo mật cho dữ liệu."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "29cdcb",
+      "question": "Hành động nào dưới đây thể hiện việc tuân thủ đúng quy định của pháp luật về bản quyền và sở hữu trí tuệ?",
+      "answers": [
+        "Trích dẫn đầy đủ tên tác giả và nguồn tài liệu khi sử dụng các số liệu, biểu đồ từ các tổ chức khác để xây dựng văn bản, đề án."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "6d8533",
+      "question": "Câu hỏi Nội dung nào sau đây là nội dung số?",
+      "answers": [
+        "Công văn có chèn biểu đồ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "dcbdbd",
+      "question": "Câu hỏi Khi dùng AI hỗ trợ soạn nội dung, cán bộ cần làm gì?",
+      "answers": [
+        "Kiểm tra lại nội dung, đối chiếu quy định, rồi điều chỉnh"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "224e18",
+      "question": "Câu hỏi Công cụ nào được sử dụng để tạo báo cáo có hình ảnh và biểu đồ?",
+      "answers": [
+        "Google Sheets"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "06ff72",
+      "question": "Câu hỏi Công cụ nào giúp tích hợp dữ liệu từ nhiều nguồn khác nhau và tự động hóa quy trình?",
+      "answers": [
+        "Google Sheets"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "653332",
+      "question": "Câu hỏi Để tạo nội dung video và hình ảnh cho báo cáo công vụ, công cụ nào là phù hợp?",
+      "answers": [
+        "Canva"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "62098e",
+      "question": "Câu hỏi Để tích hợp biểu đồ từ Excel vào báo cáo (văn bản), cần sử dụng công cụ nào?",
+      "answers": [
+        "Google Docs"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "ffece6",
+      "question": "Câu hỏi Khi sử dụng AI, bước nào là quan trọng nhất trước khi sử dụng kết quả?",
+      "answers": [
+        "Kiểm tra lại nội dung, đối chiếu quy định, rồi chỉnh sửa"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "c76bd7",
+      "question": "Câu hỏi Công cụ nào trong Google Workspace có thể thiết lập nhắc việc theo lịch?",
+      "answers": [
+        "Google Calendar"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "66cf1b",
+      "question": "Câu hỏi Tạo báo cáo tương tác có thể sử dụng công cụ nào?",
+      "answers": [
+        "Google Docs"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "673123",
+      "question": "Câu hỏi Khi tích hợp nội dung số vào báo cáo, cách nào là đúng?",
+      "answers": [
+        "Dán link biểu mẫu vào văn bản"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "e8cfa3",
+      "question": "Câu hỏi Công cụ nào hỗ trợ việc tạo slide có hình minh họa cho báo cáo?",
+      "answers": [
+        "Canva"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "6df29d",
+      "question": "Câu hỏi Để tạo báo cáo với nội dung tích hợp từ nhiều nguồn, cần phải:",
+      "answers": [
+        "Kết hợp dữ liệu từ các tài liệu Excel, Word, PDF"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "f0ffe3",
+      "question": "Câu hỏi Để tối ưu hóa dữ liệu trong Google Sheets, công cụ nào có thể sử dụng?",
+      "answers": [
+        "Tính năng \"Explore\""
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "f8c543",
+      "question": "Câu hỏi Công cụ nào sử dụng để tự động hóa quy trình làm việc trong Google Workspace?",
+      "answers": [
+        "Google Apps Script"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "b529d8",
+      "question": "Câu hỏi Khi sử dụng AI để hỗ trợ sáng tạo nội dung, bước nào là cần thiết?",
+      "answers": [
+        "Chỉnh sửa nội dung trước khi sử dụng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "5e61de",
+      "question": "Câu hỏi Để tích hợp nhiều nguồn dữ liệu vào một văn bản, công cụ nào là hữu ích nhất?",
+      "answers": [
+        "Google Docs và Google Sheets"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "da0001",
+      "question": "Câu hỏi Công cụ hỗ trợ tạo bảng điều khiển (dashboard) đơn giản để theo dõi công việc?",
+      "answers": [
+        "Google Sheets"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "b6551a",
+      "question": "Câu hỏi Khi sử dụng công cụ AI để tạo nội dung, cán bộ cần:",
+      "answers": [
+        "Xem xét và điều chỉnh kết quả"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "0e94ac",
+      "question": "Câu hỏi Khi soạn thảo công văn và tích hợp biểu đồ, công cụ nào là phù hợp nhất?",
+      "answers": [
+        "Microsoft Word"
       ],
       "select_all": false
     }
