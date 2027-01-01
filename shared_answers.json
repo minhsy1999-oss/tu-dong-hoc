@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-01T08:10:06Z",
-  "count": 320,
+  "updated_at": "2027-01-01T08:10:10Z",
+  "count": 384,
   "entries": [
     {
       "host": "",
@@ -3533,6 +3533,731 @@
       "question": "Câu hỏi Khi soạn thảo công văn và tích hợp biểu đồ, công cụ nào là phù hợp nhất?",
       "answers": [
         "Microsoft Word"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "0716d8",
+      "question": "Theo nội dung về các nguyên tắc bảo vệ dữ liệu cá nhân, việc \"Sử dụng dữ liệu\" cần phải tuân thủ quy định nào sau đây?",
+      "answers": [
+        "Sử dụng đúng mục đích, không chia sẻ, sao chép hay truyền tải cho bên thứ ba."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "796c92",
+      "question": "Câu hỏi Đâu là yếu tố quan trọng nhất khi viết một câu lệnh (prompt) hiệu quả cho AI?",
+      "answers": [
+        "Cung cấp vai trò, bối cảnh và yêu cầu định dạng cụ thể"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "e66be4",
+      "question": "'Câu hỏi' Khi bạn thấy một bài viết có tiêu đề \"CHẤN ĐỘNG: Phát hiện...\" và không ghi rõ nguồn tin, bạn nên làm gì?",
+      "answers": [
+        "Nghi ngờ và kiểm tra trên các nguồn báo chính thống"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "30fd69",
+      "question": "Câu hỏi Theo Luật Sở hữu trí tuệ Việt Nam, hành vi nào KHÔNG phải là vi phạm bản quyền?",
+      "answers": [
+        "Sao chép 1 bản sách để học tập cá nhân, không bán"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "3ecc40",
+      "question": "Câu hỏi iấy phép Creative Commons nào cho phép sử dụng cho mọi mục đích miễn là ghi tên tác giả?",
+      "answers": [
+        "CC BY"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "91016d",
+      "question": "Câu hỏi Trong Zapier, \"Trigger\" có nghĩa là gì?",
+      "answers": [
+        "Sự kiện bắt đầu một quy trình tự động"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "96ea66",
+      "question": "Câu hỏi Biện pháp quan trọng nhất để bảo vệ thiết bị khỏi truy cập trái phép là gì?",
+      "answers": [
+        "Dùng tài khoản công vụ và mật khẩu phức tạp"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "310c9f",
+      "question": "Câu hỏi Nguyên tắc bảo mật khi sử dụng mạng xã hội là gì?",
+      "answers": [
+        "Không chia sẻ thông tin cá nhân, bảo mật tài khoản"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "ebeb1b",
+      "question": "Câu hỏi Để quản lý mật khẩu an toàn, bạn nên làm gì?",
+      "answers": [
+        "Thay đổi mật khẩu định kỳ, không dùng mật khẩu mặc định"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "0daf34",
+      "question": "Câu hỏi Mã OTP là gì?",
+      "answers": [
+        "Mật khẩu dùng một lần gửi qua SMS/email"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "a729fc",
+      "question": "Câu hỏi Để tránh rủi ro lừa đảo qua AI, bạn cần làm gì?",
+      "answers": [
+        "Xác minh thông tin qua công cụ kiểm chứng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "dcc082",
+      "question": "Câu hỏi Để bảo vệ sức khỏe mắt khi làm việc với thiết bị điện tử, bạn nên làm gì?",
+      "answers": [
+        "Áp dụng quy tắc 20-20-20"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "672415",
+      "question": "Câu hỏi Biện pháp KHÔNG giúp bảo vệ sức khỏe trong môi trường số là gì?",
+      "answers": [
+        "Dùng công nghệ thay thế vận động"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "e61e7e",
+      "question": "Câu hỏi Biện pháp tiết kiệm năng lượng khi dùng thiết bị số là gì?",
+      "answers": [
+        "Bật chế độ tiết kiệm điện, tắt khi không dùng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "ab4321",
+      "question": "Câu hỏi Rác thải điện tử KHÔNG bao gồm?",
+      "answers": [
+        "Thiết bị còn dùng tốt, có thể bán lại"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "c78718",
+      "question": "Câu hỏi Tác động của công nghệ số đến môi trường là gì?",
+      "answers": [
+        "Tạo dấu chân carbon, tiêu thụ năng lượng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "799491",
+      "question": "Câu hỏi Để bảo vệ môi trường, bạn nên làm gì với thiết bị điện tử cũ?",
+      "answers": [
+        "Mang đến điểm thu gom/tái chế"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "60e190",
+      "question": "Câu hỏi Điều nào đúng khi sử dụng phần mềm bảo mật?",
+      "answers": [
+        "Cập nhật định kỳ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "9c48a9",
+      "question": "Câu hỏi Mối nguy hiểm lớn nhất khi dùng AI trong công việc là gì?",
+      "answers": [
+        "AI tạo nội dung giả mạo"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "94199d",
+      "question": "Câu hỏi Tính năng KHÔNG gây hại cho sức khỏe là gì?",
+      "answers": [
+        "Tập thể dục, giãn cơ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "cb6096",
+      "question": "Câu hỏi Sử dụng mật khẩu phức tạp giúp điều gì?",
+      "answers": [
+        "Bảo vệ tài khoản tốt hơn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "7a4b65",
+      "question": "Trình tự nào sau đây phản ánh đúng quy trình xử lý sự cố?",
+      "answers": [
+        "Nhận diện -> Cách ly -> Phân tích nguyên nhân -> Đề xuất giải pháp -> Triển khai -> Kiểm tra -> Báo cáo và Cải tiến."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "9fe7e1",
+      "question": "Đâu là mô tả đúng nhất về vai trò của Chữ ký số và RPA trong môi trường số?",
+      "answers": [
+        "Chữ ký số đảm bảo tính xác thực và toàn vẹn của văn bản điện tử, còn RPA tự động thực hiện các tác vụ lặp lại theo quy trình có sẵn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "faa418",
+      "question": "Khi được cấp trên yêu cầu tổng hợp báo cáo doanh số các năm và thiết kế biểu đồ để trình bày trong cuộc họp trực tuyến, chúng ta cần sử dụng những năng lực số nào trong “Khung năng lực số” để hoàn thành tốt nhiệm vụ này?",
+      "answers": [
+        "Tổng hợp tất cả các năng lực trên: Từ khai thác dữ liệu, sáng tạo biểu đồ đến sử dụng nền tảng số để giao tiếp báo cáo."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "ab436c",
+      "question": "Câu hỏi Đặc điểm nào sau đây KHÔNG phải là rủi ro khi sử dụng AI trong công việc văn phòng?",
+      "answers": [
+        "AI thay thế hoàn toàn tư duy và quyết định chiến lược của con người"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "9476c9",
+      "question": "Câu hỏi Khi máy tính bị treo, đơ và không thao tác được, bước đầu tiên nên làm là gì?",
+      "answers": [
+        "Nhận diện và xác định rõ sự cố"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "a3e112",
+      "question": "Câu hỏi Việc tự đánh giá năng lực số cá nhân giúp quan trọng nhất trong việc gì?",
+      "answers": [
+        "Góp phần vào mục tiêu chuyển đổi số của cơ quan và quốc gia"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "c2ebcf",
+      "question": "Câu hỏi Cách đúng để xử lý máy tính bị treo do xung đột phần mềm là gì?",
+      "answers": [
+        "Cập nhật hệ thống và driver"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "2d2bfb",
+      "question": "Câu hỏi Nguyên nhân phổ biến gây lỗi kết nối Wi-Fi là gì?",
+      "answers": [
+        "Driver mạng lỗi/chưa cập nhật"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "1a5830",
+      "question": "Câu hỏi Ứng dụng nào là ví dụ điển hình của AI trong công việc văn phòng?",
+      "answers": [
+        "Kiểm tra ngữ pháp và cải thiện câu văn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "159918",
+      "question": "Câu hỏi Khi chọn giải pháp công nghệ cho một vấn đề công việc, bước đầu tiên là gì?",
+      "answers": [
+        "Xác định vấn đề"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "aa2490",
+      "question": "Câu hỏi Khi sử dụng chữ ký số trong công sở cần chú ý điều gì?",
+      "answers": [
+        "Bảo vệ USB Token"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "0f1571",
+      "question": "Câu hỏi Công cụ nào có thể dùng để tự động hóa quy trình công việc?",
+      "answers": [
+        "Trello AI"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "450280",
+      "question": "Câu hỏi Phần mềm không thể cài đặt có thể do nguyên nhân nào?",
+      "answers": [
+        "Bộ nhớ đầy hoặc xung đột phần mềm"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "387b4a",
+      "question": "Câu hỏi Mục tiêu của việc ứng dụng công nghệ số trong công việc là gì?",
+      "answers": [
+        "Cải tiến quy trình, tối ưu thời gian"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "da724b",
+      "question": "Câu hỏi Phần mềm nào KHÔNG phải phần mềm văn phòng?",
+      "answers": [
+        "Adobe Photoshop"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "8cb559",
+      "question": "Câu hỏi Biện pháp quan trọng để bảo vệ dữ liệu khi dùng AI là gì?",
+      "answers": [
+        "Chỉ dùng AI được xác minh, đảm bảo bảo mật"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "1ff7ec",
+      "question": "Câu hỏi RPA giúp cải thiện công việc như thế nào?",
+      "answers": [
+        "Tự động hóa tác vụ lặp lại, tiết kiệm thời gian"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "7480b8",
+      "question": "Câu hỏi Để bảo vệ sức khỏe khi làm việc lâu với công nghệ số, cần làm gì?",
+      "answers": [
+        "Điều chỉnh tư thế và nghỉ ngơi"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "23f4f3",
+      "question": "Câu hỏi Phần mềm hỗ trợ soạn thảo, cải thiện câu văn và kiểm tra ngữ pháp là gì?",
+      "answers": [
+        "Grammarly AI"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-CCVC+NB04",
+      "course_code": "NinhBinh-CCVC",
+      "code": "0f01f1",
+      "question": "Câu hỏi Giải pháp cải thiện quản lý văn bản trong công sở là gì?",
+      "answers": [
+        "Phần mềm quản lý văn bản điện tử"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "ec2342",
+      "question": "Lợi ích chính của AI tạo sinh về mặt hiệu quả là gì? Câu 1",
+      "answers": [
+        "Nó tự động hóa các công việc tốn thời gian, giúp con người có thêm thời gian để làm việc sáng tạo hơn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "65b657",
+      "question": "Ví dụ nào sau đây là việc sử dụng AI tạo sinh để cá nhân hóa? Câu 2",
+      "answers": [
+        "Tạo chiến dịch tiếp thị phù hợp với sở thích cá nhân của từng người."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "d3ef1a",
+      "question": "Ứng dụng nào sau đây chuyển văn bản thành hình ảnh?",
+      "answers": [
+        "Image Creator trong Microsoft Designer"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "224746",
+      "question": "Mô hình nào được sử dụng để tự động ghi chép cuộc họp bằng cách chuyển giọng nói thành văn bản?",
+      "answers": [
+        "TurboScribe"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "89d9d6",
+      "question": "Khi tạo Prompt để tóm tắt nội dung văn bản, điều nào sau đây là quan trọng nhất?",
+      "answers": [
+        "Đảm bảo Prompt chỉ định độ dài và phong cách tóm tắt mong muốn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "7ff7d3",
+      "question": "Trong một Prompt yêu cầu viết email, yếu tố nào cần được làm rõ để có kết quả phù hợp?",
+      "answers": [
+        "Đối tượng nhận email và mục đích của email."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "fedd70",
+      "question": "Đâu là ví dụ đúng về Prompt yêu cầu tóm tắt một bài báo? Câu 3:",
+      "answers": [
+        "\"Viết một bản tóm tắt ngắn gọn (khoảng 100 từ) của bài báo, tập trung vào các ý chính và bỏ qua các chi tiết không quan trọng.\""
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "21fc6d",
+      "question": "Khi nào bạn nên sử dụng one-shot prompting?",
+      "answers": [
+        "Khi chỉ cần một ví dụ để hướng dẫn AI hiểu cách trả lời."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "252065",
+      "question": "Đặc điểm nào dưới đây là điểm nổi bật của kỹ thuật Chain of Thought?",
+      "answers": [
+        "Cung cấp các bước suy luận rõ ràng trong Prompt để giúp AI giải quyết bài toán."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "2c4f46",
+      "question": "Trong few-shot prompting, điều quan trọng nhất khi chọn các ví dụ là gì?",
+      "answers": [
+        "Chọn các ví dụ đại diện cho bài toán cần giải quyết."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-AI+NB01",
+      "course_code": "NinhBinh-AI",
+      "code": "a56b13",
+      "question": "Chain of Thought có thể được kết hợp với few-shot prompting trong trường hợp nào?",
+      "answers": [
+        "Khi cần giải thích bài toán bằng nhiều bước suy luận cùng ví dụ cụ thể."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "32396a",
+      "question": "Mã độc Sasser tấn công vào",
+      "answers": [
+        "Lỗ hổng của Windows XP"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "460473",
+      "question": "Đúng hay Sai: Ở khía cạnh kỹ thuật, các thuật ngữ malware và virus là giống nhau?",
+      "answers": [
+        "Sai"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "bbbbc9",
+      "question": "Khi lây nhiễm, mã độc thường chèn thêm các đoạn mã nào vào file bị nhiễm?",
+      "answers": [
+        "Mã kích hoạt, mã lây lan, mã hoạt động"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "549604",
+      "question": "Sau khi lây nhiễm làm thế nào để mã độc hoạt động được? (Hãy chọn tất cả đáp án đúng)",
+      "answers": [
+        "Chèn lệnh jump nhảy đến đoạn mã độc trước",
+        "Chèn lệnh jump nhảy đến chức năng chính của file ở cuối đoạn mã độc"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "fc193c",
+      "question": "Mã độc lây vào file như thế nào? (Hãy chọn tất cả đáp án đúng)",
+      "answers": [
+        "Chèn đoạn mã độc vào cuối file và chèn lệnh jump để kích hoạt mã độc",
+        "Chia mã độc thành nhiều đoạn mã và chèn lẫn vào các đoạn mã của file ở nhiều nơi"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "b7ba1f",
+      "question": "Thông thường, quá trình eKYC xác thực các thông tin nào của khách hàng? (hãy chọn tất cả các đáp án đúng)",
+      "answers": [
+        "Mật khẩu tài khoản",
+        "Ảnh chụp giấy tờ tài liệu",
+        "Khuôn mặt"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "c4c9f9",
+      "question": "Google sử dụng cách xác thực ở bước thứ 2 nào mà trên Facebook không cung cấp?",
+      "answers": [
+        "Mật khẩu OTP qua cuộc gọi"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "06e808",
+      "question": "Những thông nào nào sau đây được coi là thông tin cá nhân? (hãy chọn tất cả các đáp án đúng)",
+      "answers": [
+        "Thông tin liên lạc",
+        "Địa chỉ gia đình",
+        "Các mối quan hệ xã hội",
+        "Sở thích",
+        "Thói quen hoạt động",
+        "Ví trí hoạt động",
+        "Lịch sử học tập và làm việc"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "6b026f",
+      "question": "Thông tin cá nhân có thể bị lộ trong những tình huống nào sau đây? (hãy chọn tất cả các đáp án đúng)",
+      "answers": [
+        "Tin tặc tấn công đánh cắp dữ liệu",
+        "Người dùng chia sẻ thông tin trên các hội nhóm mạng xã hội Facebook, Zalo",
+        "Người dùng chia sẻ thông tin vào các bài viết không rõ nguồn gốc trên Facebook",
+        "Người dùng đăng ký thông tin tham gia các chương trình tặng quà không rõ nguồn gốc",
+        "Người dùng được gắn tên vào các bài viết của người thân, bạn bè",
+        "Người dùng sử dụng tài khoản Facebook để đăng nhập vào các website, ứng dụng khác",
+        "Người dùng đăng ký thông tin tài khoản trên một Website, ứng dụng bất kỳ",
+        "Người dùng sử dụng các ứng dụng tiện ích xử lý ảnh chân dung",
+        "Người dùng đăng video trên Tiktok ở chế độ công khai",
+        "Người dùng đặt chế độ công khai cho hồ sơ tài khoản Facebook",
+        "Người dùng chia sẻ các bài viết trên trang cá nhân của các mạng xã hội ở chế độ công khai"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "c82948",
+      "question": "Khi không có khả năng mua bản quyền phần mềm, người dùng nên làm gì? (Hãy chọn tất cả các đáp án đúng)",
+      "answers": [
+        "Tìm phần mềm miễn phí tương ứng tại các nguồn tin cậy"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "018ab8",
+      "question": "Chính sách truy cập nào sau đây đảm bảo an toàn",
+      "answers": [
+        "Cấp quyền truy cập dựa trên vai trò"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ATTT+NB02",
+      "course_code": "Cyber01",
+      "code": "c79c18",
+      "question": "Hoạt động nào sau đây cần thực hiện để đảm bảo an ninh vật lý? (Hãy chọn tất cả các đáp án đúng)",
+      "answers": [
+        "Tập huấn về phòng chống cháy nổ",
+        "Lắp đặt hệ thống phòng chống chập điện, mất điện"
       ],
       "select_all": false
     }
