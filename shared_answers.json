@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-01T08:10:01Z",
-  "count": 160,
+  "updated_at": "2027-01-01T08:10:04Z",
+  "count": 240,
   "entries": [
     {
       "host": "",
@@ -1760,6 +1760,895 @@
       "question": "Câu hỏi Tại sao khi điện thoại bị nóng, không nên tiếp tục sử dụng ứng dụng nặng hoặc cắm sạc?",
       "answers": [
         "Vì nhiệt độ cao có thể làm hỏng pin và các linh kiện bên trong thiết bị."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "d28d74",
+      "question": "Câu hỏi Tại sao khi tự tìm kiếm cách sửa lỗi kỹ thuật, người dùng nên tìm kiếm trên nhiều nguồn khác nhau?",
+      "answers": [
+        "Để so sánh thông tin, đảm bảo hướng dẫn mình làm theo là chính xác và an toàn."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "feb803",
+      "question": "Câu hỏi Việc dùng AI để \"tạo nội dung\" (ví dụ: tạo lời chúc Tết tự động) thể hiện \"Sáng tạo công nghệ số\" như thế nào?",
+      "answers": [
+        "Thể hiện khả năng kết hợp công cụ AI với nhu cầu cá nhân để tạo ra sản phẩm độc đáo."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "64ba44",
+      "question": "Câu hỏi Để chuẩn bị mua điện thoại mới, việc liệt kê các nhu cầu (gọi video, xem YouTube...) có ý nghĩa gì?",
+      "answers": [
+        "Giúp xác định các tính năng cần thiết để chọn đúng loại thiết bị (ví dụ: camera tốt, pin khỏe, màn hình lớn)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "836881",
+      "question": "Câu hỏi Thực hành theo nhóm\" khi học kỹ năng số được khuyến nghị vì lợi ích gì?",
+      "answers": [
+        "Giúp vừa học hỏi kinh nghiệm từ bạn bè, vừa tăng kết nối xã hội và động lực học tập."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "d24442",
+      "question": "Câu hỏi Tình huống: Chú Ba gọi video Zalo cho con gái bị gián đoạn vì Wi-Fi yếu. Chú nên làm gì tiếp theo?",
+      "answers": [
+        "Di chuyển đến gần bộ định tuyến (router) Wi-Fi hơn hoặc kiểm tra xem có ai đang dùng hết băng thông mạng không."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "3fd6c5",
+      "question": "Câu hỏi Tình huống: Anh Hai tìm thông tin trên Google về cách trồng cây mới bằng từ khóa \"trồng cây\". Anh nên sửa lại từ khóa như thế nào?",
+      "answers": [
+        "Thêm chi tiết cụ thể: \"kỹ thuật trồng cây [tên loại cây] và cách chăm sóc\"."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "347f50",
+      "question": "Câu hỏi Tình huống: Điện thoại anh Năm không sạc pin vào dù đã khởi động lại. Bước kiểm tra tiếp theo nên làm là gì?",
+      "answers": [
+        "Thử dùng một củ sạc (adapter) và một sợi cáp sạc khác để xác định xem lỗi do cáp, củ sạc hay do điện thoại."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "518494",
+      "question": "Câu hỏi Tình huống: Bác Tám gặp loại sâu bệnh lạ trên ruộng lúa mà không biết tên. Công cụ nào giúp tìm kiếm bằng hình ảnh?",
+      "answers": [
+        "Google Lens hoặc các ứng dụng nhận dạng cây trồng, sâu bệnh bằng camera."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-NLDDN+NB05",
+      "course_code": "",
+      "code": "f6f418",
+      "question": "Câu hỏi Tình huống: Chị Bảy muốn tạo thiệp điện tử chúc mừng sinh nhật mẹ. Chị nên dùng loại công cụ nào?",
+      "answers": [
+        "Các ứng dụng chỉnh sửa ảnh/thiết kế cơ bản trên điện thoại (ví dụ: Canva phiên bản miễn phí, Picart)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "02acd2",
+      "question": "Multiple Choice Chuyển đổi số được hiểu là gì?",
+      "answers": [
+        "Ứng dụng công nghệ số vào mọi hoạt động sản xuất, kinh doanh, quản trị để thay đổi cách vận hành và tạo giá trị mới."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "f14646",
+      "question": "Multiple Choice Chuyển đổi số tác động đến quy trình vận hành như thế nào?",
+      "answers": [
+        "Tự động hóa công việc lặp lại, giảm lỗi.",
+        "Giảm giấy tờ, tiết kiệm chi phí.",
+        "Theo dõi thời gian thực nhân sự – sản xuất – đơn hàng."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "e88fef",
+      "question": "Multiple Choice Yếu tố \"minh bạch\" trong đạo đức sử dụng AI nghĩa là",
+      "answers": [
+        "Hiểu được cách AI đưa ra quyết định."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "0805b1",
+      "question": "Multiple Choice Cấp độ đầu tiên trong quá trình chuyển đổi số là gì?",
+      "answers": [
+        "Số hóa (Digitization)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "a11e46",
+      "question": "Multiple Choice Chuyển đổi số (Digital Transformation) được hiểu là gì?",
+      "answers": [
+        "Quá trình tích hợp công nghệ số vào mọi hoạt động của tổ chức"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "bf9e4e",
+      "question": "Multiple Choice Công nghệ nào được xem là \"trái tim\" của chuyển đổi số?",
+      "answers": [
+        "Trí tuệ nhân tạo (AI)"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "e5dd2b",
+      "question": "Multiple Choice Ở cấp độ \"ứng dụng số\" (Digitalization), doanh nghiệp chủ yếu tập trung vào hoạt động nào?",
+      "answers": [
+        "Số hóa tài liệu giấy tờ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "41e002",
+      "question": "Multiple Choice Trong chuyển đổi số, yếu tố nào được xem là \"trung tâm\" của mọi thay đổi?",
+      "answers": [
+        "Con người"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "255323",
+      "question": "Multiple Choice Một trong những lợi ích chính của chuyển đổi số trong doanh nghiệp là:",
+      "answers": [
+        "Tăng hiệu quả và năng suất lao động"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "fcdce0",
+      "question": "Multiple Choice Công cụ nào sau đây KHÔNG phải là ví dụ của trí tuệ nhân tạo tạo sinh (Generative AI)?",
+      "answers": [
+        "PowerPoint"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "730b0e",
+      "question": "Multiple Choice \"AI hẹp\" (Narrow AI) có đặc điểm là:",
+      "answers": [
+        "Chỉ thực hiện một nhiệm vụ cụ thể"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "9c9840",
+      "question": "Multiple Choice Một hành động sử dụng AI đúng đạo đức là:",
+      "answers": [
+        "Dùng AI hỗ trợ viết nhưng có chỉnh sửa và trích nguồn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "89af39",
+      "question": "Multiple Choice Theo quy định hiện hành ở Việt Nam, việc bảo vệ dữ liệu cá nhân thuộc phạm vi điều chỉnh của văn bản nào?",
+      "answers": [
+        "Luật An toàn thông tin mạng 2015"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "51fb6a",
+      "question": "Multiple Choice Phân biệt giữa \"tin học hóa\" và \"chuyển đổi số\" chủ yếu dựa trên yếu tố nào?",
+      "answers": [
+        "Mức độ thay đổi mô hình và tư duy quản lý"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "23fc86",
+      "question": "Multiple Choice Vì sao doanh nghiệp nhỏ và vừa (SMEs) gặp khó khăn trong chuyển đổi số?",
+      "answers": [
+        "Thiếu nhân lực có kỹ năng số và chi phí đầu tư"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "733fe6",
+      "question": "Multiple Choice Trí tuệ nhân tạo giúp cải thiện trải nghiệm khách hàng bằng cách nào?",
+      "answers": [
+        "Phân tích dữ liệu hành vi và cá nhân hóa dịch vụ"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "e55fdb",
+      "question": "Multiple Choice Trong văn hóa doanh nghiệp số, yếu tố nào là quan trọng nhất để duy trì sự phát triển bền vững?",
+      "answers": [
+        "Minh bạch, hợp tác và đổi mới"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "a9c094",
+      "question": "Multiple Choice Khi sử dụng Generative AI để tạo nội dung, người lao động cần làm gì đầu tiên để đảm bảo tính chính xác?",
+      "answers": [
+        "Ghi rõ nguồn và kiểm chứng thông tin đầu ra"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "cce3d8",
+      "question": "Multiple Choice Một doanh nghiệp sử dụng chatbot để trả lời khách hàng tự động. Đây là ví dụ của:",
+      "answers": [
+        "Ứng dụng số"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "9ad418",
+      "question": "Multiple Choice Bạn được giao dùng AI để viết bài giới thiệu sản phẩm mới. Để tuân thủ đạo đức số, bạn cần:",
+      "answers": [
+        "Kiểm tra, chỉnh sửa và thêm thông tin nguồn gốc sản phẩm"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "1ec1bf",
+      "question": "Multiple Choice Một công ty nông nghiệp áp dụng cảm biến IoT để giám sát độ ẩm và điều chỉnh tưới tiêu tự động. Đây là minh chứng cho:",
+      "answers": [
+        "Chuyển đổi số trong nông nghiệp"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "f10933",
+      "question": "Multiple Choice Bạn đang làm việc trong doanh nghiệp vừa chuyển sang mô hình \"Hybrid Work\". Để thích nghi, bạn cần ưu tiên kỹ năng nào?",
+      "answers": [
+        "Kỹ năng giao tiếp và cộng tác trực tuyến"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "b89c0f",
+      "question": "Multiple Choice Trong quá trình dùng AI hỗ trợ công việc, bạn phát hiện đầu ra có thông tin sai lệch. Cách xử lý phù hợp nhất là:",
+      "answers": [
+        "Báo cáo cho người quản lý và chỉnh sửa thông tin trước khi sử dụng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "d23282",
+      "question": "Multiple Choice Để tìm đúng một cụm từ trong tìm kiếm, ta dùng",
+      "answers": [
+        "Dấu ngoặc kép ( \" \" )."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "145bf8",
+      "question": "Multiple Choice Quy trình kiểm chứng, xác thực dữ liệu gồm: (Slide 9)",
+      "answers": [
+        "Kiểm tra nguồn.",
+        "Kiểm tra thời gian.",
+        "Kiểm tra tác giả và bằng chứng.",
+        "Đối chiếu chéo với nguồn độc lập khác."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "acc950",
+      "question": "Multiple Choice Mục tiêu chính của hoạt động tìm kiếm dữ liệu số trong doanh nghiệp là gì?",
+      "answers": [
+        "Thu thập, chọn lọc và sử dụng thông tin phục vụ sản xuất, kinh doanh"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "a42dba",
+      "question": "Multiple Choice Công cụ nào sau đây được sử dụng để tìm kiếm dữ liệu mở (Open Data)?",
+      "answers": [
+        "data.gov.vn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "b51a97",
+      "question": "Multiple Choice Trong quá trình tìm kiếm, toán tử site: dùng để làm gì?",
+      "answers": [
+        "Giới hạn kết quả trong một trang web cụ thể"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "572f5a",
+      "question": "Multiple Choice Khi tìm kiếm thông tin, bước đầu tiên cần thực hiện là:",
+      "answers": [
+        "Xác định rõ mục tiêu và phạm vi tìm kiếm"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c9d481",
+      "question": "Multiple Choice Dữ liệu có cấu trúc là loại dữ liệu:",
+      "answers": [
+        "Có tổ chức theo hàng, cột, dễ phân tích"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "10edc6",
+      "question": "Multiple Choice Mục tiêu của hoạt động kiểm chứng thông tin là:",
+      "answers": [
+        "Xác nhận tính chính xác và nguồn gốc thông tin"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "678fa5",
+      "question": "Multiple Choice Công cụ nào giúp phát hiện hình ảnh bị giả mạo?",
+      "answers": [
+        "TinEye"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "2ec713",
+      "question": "Add the question text, or prompt, here. This text is required. Multiple Choice You can use this template as a guide to the simple editor markdown and OLX markup to use for multiple choice problems. Edit this component to replace this template with your own assessment.",
+      "answers": [
+        "the correct answer"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "015dad",
+      "question": "Multiple Choice Công cụ phù hợp cho cuộc họp đông người, chia sẻ màn hình, tài liệu: (Slide 11)",
+      "answers": [
+        "Google Meet, Zoom, Microsoft Teams."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c61d7a",
+      "question": "Multiple Choice Ba mức quyền truy cập tài liệu khi chia sẻ là",
+      "answers": [
+        "Chỉ xem (Viewer).",
+        "Nhận xét (Commenter).",
+        "Chỉnh sửa (Editor)."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "850ca1",
+      "question": "Multiple Choice Quy tắc 3 \"KHÔNG\" khi giao tiếp số gồm: (Slide 53)",
+      "answers": [
+        "Không chửi tục, xúc phạm, kích động xung đột.",
+        "Không lan truyền tin giả, thông tin sai sự thật.",
+        "Không lừa đảo, phát tán nội dung vi phạm pháp luật."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "7f26f5",
+      "question": "Multiple Choice Giao tiếp trong môi trường số là gì?",
+      "answers": [
+        "Giao tiếp qua các nền tảng công nghệ trực tuyến"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "eb0fa3",
+      "question": "Multiple Choice Công cụ nào sau đây được sử dụng phổ biến để làm việc nhóm trực tuyến?",
+      "answers": [
+        "Trello"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "0e1f4c",
+      "question": "Multiple Choice Nguyên tắc quan trọng nhất khi họp trực tuyến là:",
+      "answers": [
+        "Tôn trọng người đang phát biểu"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "ca48c8",
+      "question": "Multiple Choice Ứng xử văn minh trong không gian mạng KHÔNG bao gồm hành vi nào sau đây?",
+      "answers": [
+        "Sử dụng ngôn từ xúc phạm, mỉa mai"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "422ce5",
+      "question": "Multiple Choice Danh tính điện tử là gì?",
+      "answers": [
+        "Thông tin, dữ liệu giúp nhận diện cá nhân trên môi trường số"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "8b2e46",
+      "question": "Multiple Choice Vì sao kỹ năng giao tiếp số quan trọng trong doanh nghiệp hiện nay?",
+      "answers": [
+        "Là yêu cầu bắt buộc trong mọi hoạt động chuyển đổi số"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "38aee4",
+      "question": "Multiple Choice Khi làm việc nhóm trực tuyến, việc phân quyền truy cập tài liệu giúp:",
+      "answers": [
+        "Bảo mật và tránh chỉnh sửa nhầm lẫn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "8fac6f",
+      "question": "Multiple Choice Khi nhận được email có đường link lạ, bạn nên làm gì?",
+      "answers": [
+        "Bỏ qua và xóa email, báo cáo spam"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "4d05db",
+      "question": "Multiple Choice Trong họp trực tuyến, hành vi nào thể hiện sự chuyên nghiệp?",
+      "answers": [
+        "Tắt micro khi không phát biểu"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "477277",
+      "question": "Multiple Choice Một bài viết trên mạng xã hội phản ánh tiêu cực về công ty bạn. Bạn nên:",
+      "answers": [
+        "Báo cáo cho bộ phận truyền thông xử lý"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "5ea555",
+      "question": "Multiple Choice Xây dựng \"thương hiệu số cá nhân\" giúp người lao động:",
+      "answers": [
+        "Dễ được tuyển dụng và tin tưởng hơn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "532578",
+      "question": "Multiple Choice Khi bị giả mạo danh tính trên mạng, bước đầu tiên cần làm là gì?",
+      "answers": [
+        "Báo cáo vi phạm và thông báo cho bạn bè"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "ca652f",
+      "question": "Multiple Choice Vì sao phải tách biệt tài khoản cá nhân và tài khoản công việc?",
+      "answers": [
+        "Để bảo vệ dữ liệu doanh nghiệp và thông tin riêng tư"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "7990c9",
+      "question": "Multiple Choice \"Dấu vết số\" (Digital Footprint) là gì?",
+      "answers": [
+        "Dữ liệu về hoạt động của bạn trên Internet"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "a8a80f",
+      "question": "Multiple Choice Khi tham gia nhóm chat công việc, hành động nào KHÔNG nên làm?",
+      "answers": [
+        "Spam tin nhắn hoặc ảnh không liên quan"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "e8458d",
+      "question": "Multiple Choice Bạn được giao quản lý nhóm làm việc trực tuyến. Một thành viên liên tục chỉnh sửa sai nội dung tài liệu. Bạn nên:",
+      "answers": [
+        "Góp ý riêng và hướng dẫn cách sử dụng đúng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "eeb9f0",
+      "question": "Multiple Choice Khi thấy đồng nghiệp chia sẻ thông tin nội bộ của công ty lên mạng, bạn nên:",
+      "answers": [
+        "Góp ý nhẹ nhàng và báo cho quản lý phụ trách"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "bd33bd",
+      "question": "Multiple Choice Nếu email công việc bị hack, hành động đầu tiên bạn cần làm là:",
+      "answers": [
+        "Báo cáo bộ phận IT và đổi mật khẩu ngay"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c9d97b",
+      "question": "Multiple Choice Bạn được mời vào nhóm làm việc mới. Việc đầu tiên nên làm là:",
+      "answers": [
+        "Đọc kỹ mô tả nhóm, quy tắc và quyền truy cập"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "08f230",
+      "question": "Multiple Choice Khi bị quấy rối hoặc nhận tin nhắn không phù hợp qua mạng xã hội, bạn nên:",
+      "answers": [
+        "Chặn, lưu bằng chứng và báo cáo nền tảng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "966976",
+      "question": "Multiple Choice Nội dung số được hiểu là",
+      "answers": [
+        "Thông tin được tạo ra, lưu trữ, xử lý và chia sẻ dưới dạng kỹ thuật số."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c38355",
+      "question": "Multiple Choice Tải ảnh sản phẩm của thương hiệu khác về chỉnh sửa rồi dùng cho tờ rơi công ty mình là: (Slide 36)",
+      "answers": [
+        "Vi phạm về bản quyền."
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "ddc6ae",
+      "question": "Multiple Choice Nội dung số là gì?",
+      "answers": [
+        "Thông tin tồn tại dưới dạng kỹ thuật số như văn bản, hình ảnh, video"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c3a202",
+      "question": "Multiple Choice Công cụ phổ biến để soạn thảo văn bản là:",
+      "answers": [
+        "Word hoặc Google Docs"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "70d1c5",
+      "question": "Multiple Choice Canva là công cụ dùng để:",
+      "answers": [
+        "Thiết kế hình ảnh, banner, poster"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "d881a1",
+      "question": "Multiple Choice Trước khi chia sẻ nội dung, cần thực hiện bước nào sau đây?",
+      "answers": [
+        "Kiểm tra chính tả, nguồn và độ chính xác"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "a1114d",
+      "question": "Multiple Choice Hành vi nào thể hiện tuân thủ bản quyền?",
+      "answers": [
+        "Tự chụp ảnh sản phẩm của doanh nghiệp để sử dụng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "9a22a4",
+      "question": "Multiple Choice Công cụ giúp chỉnh sửa video ngắn là:",
+      "answers": [
+        "CapCut hoặc InShot"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "037c67",
+      "question": "Multiple Choice Nguyên tắc trình bày nội dung trong doanh nghiệp là:",
+      "answers": [
+        "Rõ ràng, dễ đọc, phông chữ phổ thông"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "fa1a52",
+      "question": "Multiple Choice AI có thể hỗ trợ trong việc nào sau đây?",
+      "answers": [
+        "Kiểm tra ngữ pháp và tóm tắt nội dung"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "09cb5b",
+      "question": "Multiple Choice Khi kết hợp nội dung từ nhiều nguồn, cần đảm bảo:",
+      "answers": [
+        "Thông tin có tính liên kết, rõ ràng và phù hợp mục tiêu"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "576c93",
+      "question": "Multiple Choice Khi trích dẫn hình ảnh, cần ghi:",
+      "answers": [
+        "Nguồn gốc rõ ràng, ví dụ \"Nguồn: Báo cáo nội bộ phòng Kỹ thuật\""
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "c6a87b",
+      "question": "Multiple Choice Vì sao cần viết nội dung có dấu trong văn bản số?",
+      "answers": [
+        "Giúp người đọc dễ hiểu, tránh nhầm lẫn"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "fa3f6d",
+      "question": "Multiple Choice Tại sao phải trích dẫn nguồn khi sử dụng nội dung từ Internet?",
+      "answers": [
+        "Cả A, B và C đều đúng"
+      ],
+      "select_all": false
+    },
+    {
+      "host": "ninhbinh.binhdanhocvuso.gov.vn",
+      "course_id": "course-v1:NinhBinh+NinhBinh-ND+NB06",
+      "course_code": "",
+      "code": "4f15db",
+      "question": "Multiple Choice Khi nào nên sử dụng công cụ tự động hóa?",
+      "answers": [
+        "Khi công việc có tính lặp lại"
       ],
       "select_all": false
     }
