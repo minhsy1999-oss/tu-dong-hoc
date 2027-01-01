@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-01T08:43:33Z",
-  "count": 5,
+  "updated_at": "2027-01-01T08:44:04Z",
+  "count": 6,
   "entries": [
     {
       "code": "D05013",
@@ -11,7 +11,7 @@
       "filename": "D05013.cpp",
       "source_code": "#include <iostream>\n#include <vector>\n#include <algorithm>\n\nusing namespace std;\n\nstruct Node {\n    int val;\n    Node* left;\n    Node* right;\n    Node(int x) : val(x), left(nullptr), right(nullptr) {}\n};\n\nNode* buildBalancedBST(const vector<int>& a, int l, int r) {\n    if (l > r) return nullptr;\n    int mid = l + (r - l) / 2;\n    Node* root = new Node(a[mid]);\n    root->left = buildBalancedBST(a, l, mid - 1);\n    root->right = buildBalancedBST(a, mid + 1, r);\n    return root;\n}\n\nvoid postOrder(Node* root, vector<int>& res) {\n    if (!root) return;\n    postOrder(root->left, res);\n    postOrder(root->right, res);\n    res.push_back(root->val);\n}\n\nvoid freeTree(Node* root) {\n    if (!root) return;\n    freeTree(root->left);\n    freeTree(root->right);\n    delete root;\n}\n\nvoid solve() {\n    int n;\n    if (!(cin >> n)) return;\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n    sort(a.begin(), a.end());\n    Node* root = buildBalancedBST(a, 0, n - 1);\n    vector<int> res;\n    postOrder(root, res);\n    for (int i = 0; i < n; ++i) {\n        cout << res[i] << (i == n - 1 ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n    freeTree(root);\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:43:33Z"
+      "updated_at": "2027-01-01T08:44:04Z"
     },
     {
       "code": "D05014",
@@ -21,7 +21,7 @@
       "filename": "D05014.cpp",
       "source_code": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n#include <queue>\n\nusing namespace std;\n\nstruct Node {\n    string val;\n    Node* left;\n    Node* right;\n    Node(string v) : val(v), left(nullptr), right(nullptr) {}\n};\n\nvoid NRL(Node* root, vector<string>& result) {\n    if (root == nullptr) return;\n    result.push_back(root->val);\n    NRL(root->right, result);\n    NRL(root->left, result);\n}\n\nvoid solve() {\n    string s;\n    getline(cin, s);\n    if (s.empty()) {\n        getline(cin, s);\n    }\n    stringstream ss(s);\n    string item;\n    vector<string> tokens;\n    while (ss >> item) {\n        tokens.push_back(item);\n    }\n    if (tokens.empty() || tokens[0] == \"N\") {\n        cout << endl;\n        return;\n    }\n    \n    Node* root = new Node(tokens[0]);\n    queue<Node*> q;\n    q.push(root);\n    size_t i = 1;\n    while (!q.empty() && i < tokens.size()) {\n        Node* curr = q.front();\n        q.pop();\n        \n        if (i < tokens.size()) {\n            if (tokens[i] != \"N\") {\n                curr->left = new Node(tokens[i]);\n                q.push(curr->left);\n            }\n            i++;\n        }\n        \n        if (i < tokens.size()) {\n            if (tokens[i] != \"N\") {\n                curr->right = new Node(tokens[i]);\n                q.push(curr->right);\n            }\n            i++;\n        }\n    }\n    \n    vector<string> result;\n    NRL(root, result);\n    for (size_t j = 0; j < result.size(); ++j) {\n        cout << result[j] << (j + 1 == result.size() ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        string dummy;\n        getline(cin, dummy);\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:43:33Z"
+      "updated_at": "2027-01-01T08:44:04Z"
     },
     {
       "code": "D05015",
@@ -31,7 +31,7 @@
       "filename": "D05015.cpp",
       "source_code": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n#include <queue>\n\nusing namespace std;\n\nstruct Node {\n    string val;\n    Node* left;\n    Node* right;\n    Node(string v) : val(v), left(nullptr), right(nullptr) {}\n};\n\nvoid rnl(Node* root, vector<string>& res) {\n    if (!root) return;\n    rnl(root->right, res);\n    res.push_back(root->val);\n    rnl(root->left, res);\n}\n\nvoid solve() {\n    string s;\n    getline(cin, s);\n    if (s.empty()) {\n        getline(cin, s);\n    }\n    stringstream ss(s);\n    string val;\n    if (!(ss >> val)) return;\n    \n    Node* root = new Node(val);\n    queue<Node*> q;\n    q.push(root);\n    \n    while (ss >> val) {\n        Node* curr = q.front();\n        q.pop();\n        \n        if (val != \"N\") {\n            curr->left = new Node(val);\n            q.push(curr->left);\n        }\n        \n        if (ss >> val) {\n            if (val != \"N\") {\n                curr->right = new Node(val);\n                q.push(curr->right);\n            }\n        }\n    }\n    \n    vector<string> res;\n    rnl(root, res);\n    for (int i = 0; i < res.size(); ++i) {\n        cout << res[i] << (i == res.size() - 1 ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        string dummy;\n        getline(cin, dummy);\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:43:33Z"
+      "updated_at": "2027-01-01T08:44:04Z"
     },
     {
       "code": "O1001",
@@ -41,7 +41,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        StringBuilder sb = new StringBuilder();\n        \n        while (t-- > 0) {\n            int n = sc.nextInt();\n            int[] a = new int[n];\n            for (int i = 0; i < n; i++) {\n                a[i] = sc.nextInt();\n            }\n            Arrays.sort(a);\n            for (int i = 0; i < n; i++) {\n                sb.append(a[i]);\n                if (i < n - 1) {\n                    sb.append(\" \");\n                }\n            }\n            sb.append(\"\\n\");\n        }\n        System.out.print(sb.toString());\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:43:33Z"
+      "updated_at": "2027-01-01T08:44:04Z"
     },
     {
       "code": "O1005",
@@ -51,7 +51,17 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNextInt()) {\n            int t = sc.nextInt();\n            while (t-- > 0) {\n                String x = sc.next();\n                String y = sc.next();\n                BigInteger X = new BigInteger(x);\n                BigInteger Y = new BigInteger(y);\n                System.out.println(X.add(Y));\n            }\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-01T08:43:32Z"
+      "updated_at": "2027-01-01T08:44:04Z"
+    },
+    {
+      "code": "O1006",
+      "title": "Học viện Công nghệ Bưu chính Viễn thông",
+      "language": "Java",
+      "lang_key": "java",
+      "filename": "Main.java",
+      "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            long a = sc.nextLong();\n            String bStr = sc.next();\n            BigInteger b = new BigInteger(bStr);\n            BigInteger aBig = BigInteger.valueOf(a);\n            BigInteger gcd = aBig.gcd(b);\n            System.out.println(gcd.toString());\n        }\n    }\n}\n",
+      "verdict": "AC",
+      "updated_at": "2027-01-01T08:44:04Z"
     }
   ]
 }
