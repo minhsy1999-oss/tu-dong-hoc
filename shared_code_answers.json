@@ -1,7 +1,7 @@
 {
   "version": "relay-1.0",
-  "updated_at": "2027-01-02T05:39:47Z",
-  "count": 41,
+  "updated_at": "2027-01-02T05:40:18Z",
+  "count": 42,
   "entries": [
     {
       "code": "D02021",
@@ -11,7 +11,7 @@
       "filename": "D02021.cpp",
       "source_code": "#include <iostream>\n#include <vector>\n#include <algorithm>\n\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int n;\n    if (!(cin >> n)) return 0;\n\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    for (int i = 0; i < n - 1; ++i) {\n        int min_idx = i;\n        for (int j = i + 1; j < n; ++j) {\n            if (a[j] < a[min_idx]) {\n                min_idx = j;\n            }\n        }\n        swap(a[i], a[min_idx]);\n        cout << \"Buoc \" << i + 1 << \":\";\n        for (int j = 0; j < n; ++j) {\n            cout << \" \" << a[j];\n        }\n        cout << \"\\n\";\n    }\n\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "D04004",
@@ -21,7 +21,7 @@
       "filename": "D04004.cpp",
       "source_code": "#include <iostream>\n#include <vector>\n#include <stack>\n\nusing namespace std;\n\nvoid solve() {\n    int V, E;\n    if (!(cin >> V >> E)) return;\n    vector<vector<int> > adj(V + 1);\n    for (int i = 0; i < E; ++i) {\n        int u, v;\n        cin >> u >> v;\n        if (u >= 1 && u <= V && v >= 1 && v <= V) {\n            adj[u].push_back(v);\n            adj[v].push_back(u);\n        }\n    }\n\n    vector<bool> visited(V + 1, false);\n    int components = 0;\n    \n    for (int i = 1; i <= V; ++i) {\n        if (!visited[i]) {\n            components++;\n            stack<int> s;\n            s.push(i);\n            visited[i] = true;\n            \n            while (!s.empty()) {\n                int u = s.top();\n                s.pop();\n                \n                for (size_t j = 0; j < adj[u].size(); ++j) {\n                    int v = adj[u][j];\n                    if (!visited[v]) {\n                        visited[v] = true;\n                        s.push(v);\n                    }\n                }\n            }\n        }\n    }\n    cout << components << \"\\n\";\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int T;\n    if (cin >> T) {\n        while (T--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "D05004",
@@ -31,7 +31,7 @@
       "filename": "D05004.cpp",
       "source_code": "#include <iostream>\n#include <vector>\n#include <queue>\n#include <algorithm>\n\nusing namespace std;\n\nstruct Node {\n    int id;\n    int left;\n    int right;\n    int depth;\n    Node() : id(-1), left(-1), right(-1), depth(-1) {}\n};\n\nvoid solve() {\n    int n;\n    if (!(cin >> n)) return;\n    \n    vector<Node> nodes(10005);\n    vector<bool> exists(10005, false);\n    vector<bool> has_parent(10005, false);\n    \n    int root = -1;\n    \n    for (int i = 0; i < n; ++i) {\n        int u, v;\n        char x;\n        cin >> u >> v >> x;\n        \n        exists[u] = true;\n        exists[v] = true;\n        has_parent[v] = true;\n        \n        if (nodes[u].id == -1) nodes[u].id = u;\n        if (nodes[v].id == -1) nodes[v].id = v;\n        \n        if (x == 'L') {\n            nodes[u].left = v;\n        } else {\n            nodes[u].right = v;\n        }\n    }\n    \n    for (int i = 0; i <= 10000; ++i) {\n        if (exists[i] && !has_parent[i]) {\n            root = i;\n            break;\n        }\n    }\n    \n    if (root == -1) {\n        cout << \"No\\n\";\n        return;\n    }\n    \n    queue<int> q;\n    q.push(root);\n    nodes[root].depth = 0;\n    \n    int leaf_depth = -1;\n    bool is_perfect = true;\n    \n    while (!q.empty()) {\n        int u = q.front();\n        q.pop();\n        \n        int l = nodes[u].left;\n        int r = nodes[u].right;\n        \n        bool has_l = (l != -1);\n        bool has_r = (r != -1);\n        \n        if (!has_l && !has_r) {\n            if (leaf_depth == -1) {\n                leaf_depth = nodes[u].depth;\n            } else if (nodes[u].depth != leaf_depth) {\n                is_perfect = false;\n                break;\n            }\n        } else if (has_l && has_r) {\n            nodes[l].depth = nodes[u].depth + 1;\n            nodes[r].depth = nodes[u].depth + 1;\n            q.push(l);\n            q.push(r);\n        } else {\n            is_perfect = false;\n            break;\n        }\n    }\n    \n    if (is_perfect) {\n        cout << \"Yes\\n\";\n    } else {\n        cout << \"No\\n\";\n    }\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t;\n    if (cin >> t) {\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "D05013",
@@ -41,7 +41,7 @@
       "filename": "D05013.cpp",
       "source_code": "#include <iostream>\n#include <vector>\n#include <algorithm>\n\nusing namespace std;\n\nstruct Node {\n    int val;\n    Node* left;\n    Node* right;\n    Node(int x) : val(x), left(nullptr), right(nullptr) {}\n};\n\nNode* buildBalancedBST(const vector<int>& a, int l, int r) {\n    if (l > r) return nullptr;\n    int mid = l + (r - l) / 2;\n    Node* root = new Node(a[mid]);\n    root->left = buildBalancedBST(a, l, mid - 1);\n    root->right = buildBalancedBST(a, mid + 1, r);\n    return root;\n}\n\nvoid postOrder(Node* root, vector<int>& res) {\n    if (!root) return;\n    postOrder(root->left, res);\n    postOrder(root->right, res);\n    res.push_back(root->val);\n}\n\nvoid freeTree(Node* root) {\n    if (!root) return;\n    freeTree(root->left);\n    freeTree(root->right);\n    delete root;\n}\n\nvoid solve() {\n    int n;\n    if (!(cin >> n)) return;\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n    sort(a.begin(), a.end());\n    Node* root = buildBalancedBST(a, 0, n - 1);\n    vector<int> res;\n    postOrder(root, res);\n    for (int i = 0; i < n; ++i) {\n        cout << res[i] << (i == n - 1 ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n    freeTree(root);\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "D05014",
@@ -51,7 +51,7 @@
       "filename": "D05014.cpp",
       "source_code": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n#include <queue>\n\nusing namespace std;\n\nstruct Node {\n    string val;\n    Node* left;\n    Node* right;\n    Node(string v) : val(v), left(nullptr), right(nullptr) {}\n};\n\nvoid NRL(Node* root, vector<string>& result) {\n    if (root == nullptr) return;\n    result.push_back(root->val);\n    NRL(root->right, result);\n    NRL(root->left, result);\n}\n\nvoid solve() {\n    string s;\n    getline(cin, s);\n    if (s.empty()) {\n        getline(cin, s);\n    }\n    stringstream ss(s);\n    string item;\n    vector<string> tokens;\n    while (ss >> item) {\n        tokens.push_back(item);\n    }\n    if (tokens.empty() || tokens[0] == \"N\") {\n        cout << endl;\n        return;\n    }\n    \n    Node* root = new Node(tokens[0]);\n    queue<Node*> q;\n    q.push(root);\n    size_t i = 1;\n    while (!q.empty() && i < tokens.size()) {\n        Node* curr = q.front();\n        q.pop();\n        \n        if (i < tokens.size()) {\n            if (tokens[i] != \"N\") {\n                curr->left = new Node(tokens[i]);\n                q.push(curr->left);\n            }\n            i++;\n        }\n        \n        if (i < tokens.size()) {\n            if (tokens[i] != \"N\") {\n                curr->right = new Node(tokens[i]);\n                q.push(curr->right);\n            }\n            i++;\n        }\n    }\n    \n    vector<string> result;\n    NRL(root, result);\n    for (size_t j = 0; j < result.size(); ++j) {\n        cout << result[j] << (j + 1 == result.size() ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        string dummy;\n        getline(cin, dummy);\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "D05015",
@@ -61,7 +61,7 @@
       "filename": "D05015.cpp",
       "source_code": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n#include <queue>\n\nusing namespace std;\n\nstruct Node {\n    string val;\n    Node* left;\n    Node* right;\n    Node(string v) : val(v), left(nullptr), right(nullptr) {}\n};\n\nvoid rnl(Node* root, vector<string>& res) {\n    if (!root) return;\n    rnl(root->right, res);\n    res.push_back(root->val);\n    rnl(root->left, res);\n}\n\nvoid solve() {\n    string s;\n    getline(cin, s);\n    if (s.empty()) {\n        getline(cin, s);\n    }\n    stringstream ss(s);\n    string val;\n    if (!(ss >> val)) return;\n    \n    Node* root = new Node(val);\n    queue<Node*> q;\n    q.push(root);\n    \n    while (ss >> val) {\n        Node* curr = q.front();\n        q.pop();\n        \n        if (val != \"N\") {\n            curr->left = new Node(val);\n            q.push(curr->left);\n        }\n        \n        if (ss >> val) {\n            if (val != \"N\") {\n                curr->right = new Node(val);\n                q.push(curr->right);\n            }\n        }\n    }\n    \n    vector<string> res;\n    rnl(root, res);\n    for (int i = 0; i < res.size(); ++i) {\n        cout << res[i] << (i == res.size() - 1 ? \"\" : \" \");\n    }\n    cout << \"\\n\";\n}\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int t;\n    if (cin >> t) {\n        string dummy;\n        getline(cin, dummy);\n        while (t--) {\n            solve();\n        }\n    }\n    return 0;\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1001",
@@ -71,7 +71,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        StringBuilder sb = new StringBuilder();\n        \n        while (t-- > 0) {\n            int n = sc.nextInt();\n            int[] a = new int[n];\n            for (int i = 0; i < n; i++) {\n                a[i] = sc.nextInt();\n            }\n            Arrays.sort(a);\n            for (int i = 0; i < n; i++) {\n                sb.append(a[i]);\n                if (i < n - 1) {\n                    sb.append(\" \");\n                }\n            }\n            sb.append(\"\\n\");\n        }\n        System.out.print(sb.toString());\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1002",
@@ -81,7 +81,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = Integer.parseInt(sc.nextLine().trim());\n        while (t-- > 0) {\n            if (!sc.hasNextLine()) break;\n            String s = sc.nextLine().trim();\n            if (s.isEmpty()) {\n                System.out.println();\n                continue;\n            }\n            String[] words = s.split(\"\\\\s+\");\n            StringBuilder sb = new StringBuilder();\n            for (int i = 0; i < words.length; i++) {\n                if (words[i].isEmpty()) continue;\n                String w = words[i].toLowerCase();\n                String capitalized = Character.toUpperCase(w.charAt(0)) + w.substring(1);\n                sb.append(capitalized);\n                if (i < words.length - 1) {\n                    sb.append(\" \");\n                }\n            }\n            System.out.println(sb.toString());\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1003",
@@ -91,7 +91,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        int m = sc.nextInt();\n        \n        TreeSet<Integer> setA = new TreeSet<Integer>();\n        for (int i = 0; i < n; i++) {\n            setA.add(sc.nextInt());\n        }\n        \n        TreeSet<Integer> setB = new TreeSet<Integer>();\n        for (int i = 0; i < m; i++) {\n            setB.add(sc.nextInt());\n        }\n        \n        setA.retainAll(setB);\n        \n        StringBuilder sb = new StringBuilder();\n        for (Integer x : setA) {\n            sb.append(x).append(\" \");\n        }\n        if (sb.length() > 0) {\n            sb.setLength(sb.length() - 1);\n        }\n        System.out.println(sb.toString());\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1004",
@@ -101,7 +101,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            String s = sc.next();\n            if (isBeautiful(s)) {\n                System.out.println(\"YES\");\n            } else {\n                System.out.println(\"NO\");\n            }\n        }\n    }\n\n    private static boolean isBeautiful(String s) {\n        int n = s.length();\n        for (int i = 0; i < n; i++) {\n            char c = s.charAt(i);\n            // Kiểm tra chữ số chẵn ('0', '2', '4', '6', '8')\n            if (c != '0' && c != '2' && c != '4' && c != '6' && c != '8') {\n                return false;\n            }\n            // Kiểm tra tính thuận nghịch\n            if (c != s.charAt(n - 1 - i)) {\n                return false;\n            }\n        }\n        return true;\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1005",
@@ -111,7 +111,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNextInt()) {\n            int t = sc.nextInt();\n            while (t-- > 0) {\n                String x = sc.next();\n                String y = sc.next();\n                BigInteger X = new BigInteger(x);\n                BigInteger Y = new BigInteger(y);\n                System.out.println(X.add(Y));\n            }\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1006",
@@ -121,7 +121,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            long a = sc.nextLong();\n            String bStr = sc.next();\n            BigInteger b = new BigInteger(bStr);\n            BigInteger aBig = BigInteger.valueOf(a);\n            BigInteger gcd = aBig.gcd(b);\n            System.out.println(gcd.toString());\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1007",
@@ -131,7 +131,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            String s = sc.next();\n            if (!isValid(s)) {\n                System.out.println(\"INVALID\");\n            } else {\n                if (isUuThe(s)) {\n                    System.out.println(\"YES\");\n                } else {\n                    System.out.println(\"NO\");\n                }\n            }\n        }\n    }\n\n    private static boolean isValid(String s) {\n        if (s == null || s.length() == 0) return false;\n        if (s.charAt(0) == '0') return false;\n        for (int i = 0; i < s.length(); i++) {\n            char c = s.charAt(i);\n            if (c < '0' || c > '9') {\n                return false;\n            }\n        }\n        return true;\n    }\n\n    private static boolean isUuThe(String s) {\n        int len = s.length();\n        int evenCount = 0;\n        int oddCount = 0;\n        for (int i = 0; i < len; i++) {\n            char c = s.charAt(i);\n            if ((c - '0') % 2 == 0) {\n                evenCount++;\n            } else {\n                oddCount++;\n            }\n        }\n\n        if (len % 2 == 0) {\n            // Số chữ số chẵn: số chữ số chẵn > số chữ số lẻ\n            return evenCount > oddCount;\n        } else {\n            // Số chữ số lẻ: số chữ số lẻ > số chữ số chẵn\n            return oddCount > evenCount;\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1008",
@@ -141,7 +141,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNext()) {\n            String s = sc.next();\n            HashSet<Character> set = new HashSet<Character>();\n            for (int i = 0; i < s.length(); i++) {\n                set.add(s.charAt(i));\n            }\n            System.out.println(set.size());\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1009",
@@ -151,7 +151,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            BigInteger a = new BigInteger(sc.next());\n            BigInteger b = new BigInteger(sc.next());\n            \n            BigInteger zero = BigInteger.ZERO;\n            boolean cond1 = !b.equals(zero) && a.mod(b).equals(zero);\n            boolean cond2 = !a.equals(zero) && b.mod(a).equals(zero);\n            \n            if (cond1 || cond2) {\n                System.out.println(\"YES\");\n            } else {\n                System.out.println(\"NO\");\n            }\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O1011",
@@ -161,7 +161,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int t = sc.nextInt();\n        while (t-- > 0) {\n            int n = sc.nextInt();\n            TreeSet<Integer> evens = new TreeSet<Integer>();\n            TreeSet<Integer> odds = new TreeSet<Integer>(Collections.reverseOrder());\n            \n            for (int i = 0; i < n; i++) {\n                int x = sc.nextInt();\n                if (x % 2 == 0) {\n                    evens.add(x);\n                } else {\n                    odds.add(x);\n                }\n            }\n            \n            StringBuilder sb1 = new StringBuilder();\n            for (int x : evens) {\n                if (sb1.length() > 0) sb1.append(\" \");\n                sb1.append(x);\n            }\n            System.out.println(sb1.toString());\n            \n            StringBuilder sb2 = new StringBuilder();\n            for (int x : odds) {\n                if (sb2.length() > 0) sb2.append(\" \");\n                sb2.append(x);\n            }\n            System.out.println(sb2.toString());\n        }\n        sc.close();\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O2001",
@@ -171,7 +171,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.BufferedReader;\nimport java.io.FileReader;\nimport java.io.IOException;\n\npublic class Main {\n    public static void main(String[] args) {\n        try {\n            BufferedReader br = new BufferedReader(new FileReader(\"DATA.in\"));\n            String line;\n            while ((line = br.readLine()) != null) {\n                System.out.println(line);\n            }\n            br.close();\n        } catch (IOException e) {\n            // Handle exception if needed\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O2002",
@@ -181,7 +181,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        long totalSum = 0;\n        try {\n            Scanner scanner = new Scanner(new File(\"DATA.in\"));\n            while (scanner.hasNext()) {\n                if (scanner.hasNextInt()) {\n                    long val = scanner.nextLong();\n                    // Kiểm tra xem có nằm trong khoảng giá trị của kiểu int hay không\n                    if (val >= Integer.MIN_VALUE && val <= Integer.MAX_VALUE) {\n                        totalSum += val;\n                    }\n                } else {\n                    String token = scanner.next();\n                    // Thử parse token dưới dạng số nguyên (long để tránh tràn khi check khoảng int)\n                    try {\n                        long val = Long.parseLong(token);\n                        if (val >= Integer.MIN_VALUE && val <= Integer.MAX_VALUE) {\n                            totalSum += val;\n                        }\n                    } catch (NumberFormatException e) {\n                        // Không phải số hợp lệ thì bỏ qua\n                    }\n                }\n            }\n            scanner.close();\n        } catch (FileNotFoundException e) {\n            // Không tìm thấy tệp DATA.in\n        }\n        System.out.println(totalSum);\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O2003",
@@ -191,7 +191,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        TreeMap<Integer, Integer> map = new TreeMap<Integer, Integer>();\n        try {\n            Scanner sc = new Scanner(new File(\"DATA.in\"));\n            while (sc.hasNextInt()) {\n                int val = sc.nextInt();\n                if (map.containsKey(val)) {\n                    map.put(val, map.get(val) + 1);\n                } else {\n                    map.put(val, 1);\n                }\n            }\n            sc.close();\n        } catch (FileNotFoundException e) {\n            // Do nothing\n        }\n\n        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {\n            System.out.println(entry.getKey() + \" \" + entry.getValue());\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O2004",
@@ -201,7 +201,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        try {\n            DataInputStream dis = new DataInputStream(new FileInputStream(\"DATA.IN\"));\n            int[] count = new int[1000];\n            \n            // Đề bài mô tả file nhị phân chứa đúng 100000 số nguyên dương, giá trị nhỏ hơn 1000.\n            // Tùy thuộc vào cách ghi file nhị phân (có thể là DataInputStream đọc int 4 bytes hoặc ObjectInputStream),\n            // thông thường với các bài dạng này trong PTIT, file nhị phân được ghi bằng DataOutputStream hoặc ObjectOutputStream.\n            // Thường là mảng các số nguyên (int) hoặc Integer. \n            // Nếu đọc bằng DataInputStream mà lỗi EOF, ta có thể bắt ngoại lệ.\n            // Hãy thử đọc dưới dạng int (4 bytes) hoặc Integer qua ObjectInputStream nếu là đối tượng.\n            // Đa số các bài PTIT \"file nhị phân ... chứa các số nguyên\" đọc bằng DataInputStream, \n            // mỗi số là 4 bytes (int). Tổng số lượng là 100000 số.\n            \n            int totalNumbers = 100000;\n            for (int i = 0; i < totalNumbers; i++) {\n                int val = dis.readInt();\n                if (val >= 0 && val < 1000) {\n                    count[val]++;\n                }\n            }\n            dis.close();\n            \n            for (int i = 0; i < 1000; i++) {\n                if (count[i] > 0) {\n                    System.out.println(i + \" \" + count[i]);\n                }\n            }\n        } catch (Exception e) {\n            // Phòng hờ nếu đọc bằng ObjectInputStream hoặc kiểu khác, \n            // nhưng chuẩn nhất cho DataInputStream đọc 100000 số int là đây.\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O2005",
@@ -211,7 +211,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    private static final int MAX = 10000;\n\n    public static void main(String[] args) {\n        try {\n            ObjectInputStream ois = new ObjectInputStream(new BufferedInputStream(new FileInputStream(\"SONGUYEN.in\")));\n            @SuppressWarnings(\"unchecked\")\n            ArrayList<Integer> list = (ArrayList<Integer>) ois.readObject();\n            ois.close();\n\n            boolean[] isPrime = new boolean[MAX];\n            Arrays.fill(isPrime, true);\n            isPrime[0] = false;\n            if (MAX > 1) isPrime[1] = false;\n            for (int p = 2; p * p < MAX; p++) {\n                if (isPrime[p]) {\n                    for (int i = p * p; i < MAX; i += p) {\n                        isPrime[i] = false;\n                    }\n                }\n            }\n\n            int[] count = new int[MAX];\n            for (Integer num : list) {\n                if (num != null && num >= 0 && num < MAX) {\n                    if (isPrime[num]) {\n                        count[num]++;\n                    }\n                }\n            }\n\n            StringBuilder sb = new StringBuilder();\n            for (int i = 0; i < MAX; i++) {\n                if (count[i] > 0) {\n                    sb.append(i).append(\" \").append(count[i]).append(\"\\n\");\n                }\n            }\n\n            System.out.print(sb.toString());\n\n        } catch (Exception e) {\n            // ignore\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O2006",
@@ -221,7 +221,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        int MAX = 10005;\n        boolean[] isPrime = new boolean[MAX];\n        Arrays.fill(isPrime, true);\n        isPrime[0] = false;\n        isPrime[1] = false;\n        for (int p = 2; p * p < MAX; p++) {\n            if (isPrime[p]) {\n                for (int i = p * p; i < MAX; i += p) {\n                    isPrime[i] = false;\n                }\n            }\n        }\n\n        int[] count1 = new int[MAX];\n        int[] count2 = new int[MAX];\n\n        try {\n            ObjectInputStream ois1 = new ObjectInputStream(new BufferedInputStream(new FileInputStream(\"DATA1.in\")));\n            @SuppressWarnings(\"unchecked\")\n            ArrayList<Integer> list1 = (ArrayList<Integer>) ois1.readObject();\n            ois1.close();\n            for (int x : list1) {\n                if (x >= 0 && x < MAX) {\n                    count1[x]++;\n                }\n            }\n        } catch (Exception e) {\n            // Ignore if file doesn't exist\n        }\n\n        try {\n            ObjectInputStream ois2 = new ObjectInputStream(new BufferedInputStream(new FileInputStream(\"DATA2.in\")));\n            @SuppressWarnings(\"unchecked\")\n            ArrayList<Integer> list2 = (ArrayList<Integer>) ois2.readObject();\n            ois2.close();\n            for (int x : list2) {\n                if (x >= 0 && x < MAX) {\n                    count2[x]++;\n                }\n            }\n        } catch (Exception e) {\n            // Ignore if file doesn't exist\n        }\n\n        StringBuilder sb = new StringBuilder();\n        for (int i = 2; i < MAX; i++) {\n            if (isPrime[i] && count1[i] > 0 && count2[i] > 0) {\n                sb.append(i).append(\" \").append(count1[i]).append(\" \").append(count2[i]).append(\"\\n\");\n            }\n        }\n        System.out.print(sb.toString());\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3001",
@@ -231,7 +231,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.math.BigInteger;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNextBigInteger()) {\n            BigInteger tu = sc.nextBigInteger();\n            BigInteger mau = sc.nextBigInteger();\n            BigInteger gcd = tu.gcd(mau);\n            tu = tu.divide(gcd);\n            mau = mau.divide(gcd);\n            System.out.println(tu.toString() + \"/\" + mau.toString());\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3002",
@@ -241,7 +241,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (sc.hasNextLine()) {\n            String name = sc.nextLine().trim();\n            String gender = sc.nextLine().trim();\n            String dob = sc.nextLine().trim();\n            String address = sc.nextLine().trim();\n            String taxCode = sc.nextLine().trim();\n            String contractDate = sc.nextLine().trim();\n\n            System.out.println(\"00001 \" + name + \" \" + gender + \" \" + dob + \" \" + address + \" \" + taxCode + \" \" + contractDate);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3003",
@@ -251,7 +251,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\nclass Student {\n    String msv, name, gender, className, email, phone;\n\n    public Student(String msv, String name, String gender, String className, String email, String phone) {\n        this.msv = msv;\n        this.name = name;\n        this.gender = gender;\n        this.className = className;\n        this.email = email;\n        this.phone = phone;\n    }\n\n    @Override\n    public String toString() {\n        return msv + \", \" + name + \", \" + gender + \", \" + className + \", \" + email + \", \" + phone;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n        \n        List<Student> list = new ArrayList<>();\n        for (int i = 0; i < n; i++) {\n            String msv = sc.nextLine().trim();\n            String name = sc.nextLine().trim();\n            String gender = sc.nextLine().trim();\n            String className = sc.nextLine().trim();\n            String email = sc.nextLine().trim();\n            String phone = sc.nextLine().trim();\n            list.add(new Student(msv, name, gender, className, email, phone));\n        }\n        \n        for (Student s : list) {\n            System.out.println(s);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3005",
@@ -261,7 +261,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class NhanVien {\n        String ma;\n        String hoTen;\n        String gioiTinh;\n        String ngaySinh;\n        String diaChi;\n        String maSoThuhe;\n        String ngayKyHD;\n\n        public NhanVien(int id, String hoTen, String gioiTinh, String ngaySinh, String diaChi, String maSoThuhe, String ngayKyHD) {\n            this.ma = String.format(\"%05d\", id);\n            this.hoTen = hoTen;\n            this.gioiTinh = gioiTinh;\n            this.ngaySinh = ngaySinh;\n            this.diaChi = diaChi;\n            this.maSoThuhe = maSoThuhe;\n            this.ngayKyHD = ngayKyHD;\n        }\n\n        @Override\n        public String toString() {\n            return ma + \" \" + hoTen + \" \" + gioiTinh + \" \" + ngaySinh + \" \" + diaChi + \" \" + maSoThuhe + \" \" + ngayKyHD;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // bỏ dòng thừa\n        for (int i = 1; i <= n; i++) {\n            String hoTen = sc.nextLine().trim();\n            String gioiTinh = sc.nextLine().trim();\n            String ngaySinh = sc.nextLine().trim();\n            String diaChi = sc.nextLine().trim();\n            String maSoThue = sc.nextLine().trim();\n            String ngayKyHD = sc.nextLine().trim();\n\n            NhanVien nv = new NhanVien(i, hoTen, gioiTinh, ngaySinh, diaChi, maSoThue, ngayKyHD);\n            System.out.println(nv);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3006",
@@ -271,7 +271,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\nimport java.text.*;\n\npublic class Main {\n    static class NhanVien implements Comparable<NhanVien> {\n        String id;\n        String hoTen;\n        String gioiTinh;\n        String ngaySinh;\n        String diaChi;\n        String maSoThue;\n        String ngayKyHD;\n        Date parsedNgaySinh;\n\n        public NhanVien(int stt, String hoTen, String gioiTinh, String ngaySinh, String diaChi, String maSoThue, String ngayKyHD) {\n            this.id = String.format(\"%05d\", stt);\n            this.hoTen = hoTen;\n            this.gioiTinh = gioiTinh;\n            this.ngaySinh = ngaySinh;\n            this.diaChi = diaChi;\n            this.maSoThue = maSoThue;\n            this.ngayKyHD = ngayKyHD;\n            \n            try {\n                SimpleDateFormat sdf = new SimpleDateFormat(\"dd/MM/yyyy\");\n                this.parsedNgaySinh = sdf.parse(ngaySinh);\n            } catch (ParseException e) {\n                this.parsedNgaySinh = new Date(0);\n            }\n        }\n\n        @Override\n        public int compareTo(NhanVien other) {\n            return this.parsedNgaySinh.compareTo(other.parsedNgaySinh);\n        }\n\n        @Override\n        public String toString() {\n            return id + \" \" + hoTen + \" \" + gioiTinh + \" \" + ngaySinh + \" \" + diaChi + \" \" + maSoThue + \" \" + ngayKyHD;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = Integer.parseInt(sc.nextLine().trim());\n        \n        List<NhanVien> list = new ArrayList<NhanVien>();\n        for (int i = 1; i <= n; i++) {\n            String hoTen = sc.nextLine().trim();\n            String gioiTinh = sc.nextLine().trim();\n            String ngaySinh = sc.nextLine().trim();\n            String diaChi = sc.nextLine().trim();\n            String maSoThue = sc.nextLine().trim();\n            String ngayKyHD = sc.nextLine().trim();\n            \n            list.add(new NhanVien(i, hoTen, gioiTinh, ngaySinh, diaChi, maSoThue, ngayKyHD));\n        }\n        \n        Collections.sort(list);\n        \n        for (NhanVien nv : list) {\n            System.out.println(nv);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3007",
@@ -281,7 +281,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    static class Contestant {\n        int id;\n        String name;\n        String dob;\n        double totalScore;\n\n        public Contestant(int id, String name, String dob, double totalScore) {\n            this.id = id;\n            this.name = name;\n            this.dob = dob;\n            this.totalScore = totalScore;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        List<Contestant> list = new ArrayList<>();\n        double maxScore = -1;\n\n        for (int i = 1; i <= n; i++) {\n            String name = sc.nextLine().trim();\n            String dob = sc.nextLine().trim();\n            double d1 = Double.parseDouble(sc.nextLine().trim());\n            double d2 = Double.parseDouble(sc.nextLine().trim());\n            double d3 = Double.parseDouble(sc.nextLine().trim());\n            double total = d1 + d2 + d3;\n\n            list.add(new Contestant(i, name, dob, total));\n            if (total > maxScore) {\n                maxScore = total;\n            }\n        }\n\n        for (Contestant c : list) {\n            if (Math.abs(c.totalScore - maxScore) < 1e-9) {\n                System.out.println(c.id + \" \" + c.name + \" \" + c.dob + \" \" + formatScore(c.totalScore));\n            }\n        }\n    }\n\n    private static String formatScore(double score) {\n        if (score == (long) score) {\n            return String.format(Locale.US, \"%d\", (long) score);\n        } else {\n            return String.format(Locale.US, \"%.1f\", score);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3008",
@@ -291,7 +291,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Item {\n        int id;\n        String name;\n        String group;\n        double buyPrice;\n        double sellPrice;\n        double profit;\n\n        public Item(int id, String name, String group, double buyPrice, double sellPrice) {\n            this.id = id;\n            this.name = name;\n            this.group = group;\n            this.buyPrice = buyPrice;\n            this.sellPrice = sellPrice;\n            this.profit = sellPrice - buyPrice;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        List<Item> items = new ArrayList<Item>();\n        for (int i = 1; i <= n; i++) {\n            String name = sc.nextLine();\n            String group = sc.nextLine();\n            double buy = Double.parseDouble(sc.nextLine());\n            double sell = Double.parseDouble(sc.nextLine());\n            items.add(new Item(i, name, group, buy, sell));\n        }\n\n        Collections.sort(items, new Comparator<Item>() {\n            @Override\n            public int compare(Item o1, Item o2) {\n                if (o2.profit > o1.profit) return 1;\n                if (o2.profit < o1.profit) return -1;\n                return Integer.compare(o1.id, o2.id);\n            }\n        });\n\n        for (Item item : items) {\n            System.out.printf(\"%d %s %s %.2f\\n\", item.id, item.name, item.group, item.profit);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3010",
@@ -301,7 +301,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    static class Student implements Comparable<Student> {\n        String id, name, clazz, email;\n\n        public Student(String id, String name, String clazz, String email) {\n            this.id = id;\n            this.name = name;\n            this.clazz = clazz;\n            this.email = email;\n        }\n\n        @Override\n        public int compareTo(Student other) {\n            if (!this.clazz.equals(other.clazz)) {\n                return this.clazz.compareTo(other.clazz);\n            }\n            return this.id.compareTo(other.id);\n        }\n\n        @Override\n        public String toString() {\n            return id + \" \" + name + \" \" + clazz + \" \" + email;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        List<Student> list = new ArrayList<>();\n        for (int i = 0; i < n; i++) {\n            String id = sc.nextLine().trim();\n            String name = sc.nextLine().trim();\n            String clazz = sc.nextLine().trim();\n            String email = sc.nextLine().trim();\n            list.add(new Student(id, name, clazz, email));\n        }\n\n        Collections.sort(list);\n\n        for (Student s : list) {\n            System.out.println(s);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3011",
@@ -311,7 +311,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Student implements Comparable<Student> {\n        String id, name, clazz, email;\n\n        public Student(String id, String name, String clazz, String email) {\n            this.id = id;\n            this.name = name;\n            this.clazz = clazz;\n            this.email = email;\n        }\n\n        @Override\n        public int compareTo(Student other) {\n            return this.id.compareTo(other.id);\n        }\n\n        @Override\n        public String toString() {\n            return id + \" \" + name + \" \" + clazz + \" \" + email;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        List<Student> list = new ArrayList<>();\n        \n        while (sc.hasNextLine()) {\n            String id = sc.nextLine().trim();\n            if (id.isEmpty()) {\n                if (sc.hasNextLine()) {\n                    id = sc.nextLine().trim();\n                } else {\n                    break;\n                }\n            }\n            if (!sc.hasNextLine()) break;\n            String name = sc.nextLine().trim();\n            if (!sc.hasNextLine()) break;\n            String clazz = sc.nextLine().trim();\n            if (!sc.hasNextLine()) break;\n            String email = sc.nextLine().trim();\n            \n            list.add(new Student(id, name, clazz, email));\n        }\n\n        Collections.sort(list);\n\n        for (Student s : list) {\n            System.out.println(s);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3012",
@@ -321,7 +321,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    static class Student implements Comparable<Student> {\n        String id;\n        String name;\n        String className;\n        double d1, d2, d3;\n\n        public Student(String id, String name, String className, double d1, double d2, double d3) {\n            this.id = id;\n            this.name = name;\n            this.className = className;\n            this.d1 = d1;\n            this.d2 = d2;\n            this.d3 = d3;\n        }\n\n        @Override\n        public int compareTo(Student o) {\n            return this.id.compareTo(o.id);\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        List<Student> list = new ArrayList<>();\n        for (int i = 0; i < n; i++) {\n            String id = sc.nextLine().trim();\n            String name = sc.nextLine().trim();\n            String className = sc.nextLine().trim();\n            double d1 = Double.parseDouble(sc.nextLine().trim());\n            double d2 = Double.parseDouble(sc.nextLine().trim());\n            double d3 = Double.parseDouble(sc.nextLine().trim());\n            list.add(new Student(id, name, className, d1, d2, d3));\n        }\n\n        Collections.sort(list);\n\n        for (int i = 0; i < list.size(); i++) {\n            Student s = list.get(i);\n            System.out.printf(\"%d %s %s %s %.1f %.1f %.1f\\n\", \n                (i + 1), s.id, s.name, s.className, s.d1, s.d2, s.d3);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3013",
@@ -331,7 +331,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Person {\n        String name;\n        int day, month, year;\n\n        public Person(String name, String dob) {\n            this.name = name;\n            String[] parts = dob.split(\"/\");\n            this.day = Integer.parseInt(parts[0]);\n            this.month = Integer.parseInt(parts[1]);\n            this.year = Integer.parseInt(parts[2]);\n        }\n\n        // So sánh ngày sinh: trả về âm nếu this già hơn (sinh trước), dương nếu trẻ hơn (sinh sau)\n        public int compareTo(Person other) {\n            if (this.year != other.year) {\n                return Integer.compare(this.year, other.year);\n            }\n            if (this.month != other.month) {\n                return Integer.compare(this.month, other.month);\n            }\n            return Integer.compare(this.day, other.day);\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        Person[] persons = new Person[n];\n        for (int i = 0; i < n; i++) {\n            String name = sc.next();\n            String dob = sc.next();\n            persons[i] = new Person(name, dob);\n        }\n\n        Person youngest = persons[0];\n        Person oldest = persons[0];\n\n        for (int i = 1; i < n; i++) {\n            if (persons[i].compareTo(youngest) > 0) {\n                youngest = persons[i];\n            }\n            if (persons[i].compareTo(oldest) < 0) {\n                oldest = persons[i];\n            }\n        }\n\n        System.out.println(youngest.name);\n        System.out.println(oldest.name);\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3014",
@@ -341,7 +341,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class SinhVien implements Comparable<SinhVien> {\n        int stt;\n        String msv;\n        String hoTen;\n        String lop;\n        String email;\n        String doanhNghiep;\n\n        public SinhVien(int stt, String msv, String hoTen, String lop, String email, String doanhNghiep) {\n            this.stt = stt;\n            this.msv = msv;\n            this.hoTen = hoTen;\n            this.lop = lop;\n            this.email = email;\n            this.doanhNghiep = doanhNghiep;\n        }\n\n        @Override\n        public int compareTo(SinhVien o) {\n            return this.hoTen.compareTo(o.hoTen);\n        }\n\n        @Override\n        public String toString() {\n            return stt + \" \" + msv + \" \" + hoTen + \" \" + lop + \" \" + email + \" \" + doanhNghiep;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        List<SinhVien> list = new ArrayList<>();\n        for (int i = 1; i <= n; i++) {\n            String msv = sc.next();\n            String hoTen = sc.nextLine().trim();\n            if (hoTen.isEmpty()) {\n                hoTen = sc.nextLine().trim();\n            }\n            String lop = sc.next();\n            String email = sc.next();\n            String doanhNghiep = sc.next();\n            list.add(new SinhVien(i, msv, hoTen, lop, email, doanhNghiep));\n        }\n\n        int q = sc.nextInt();\n        while (q-- > 0) {\n            String dn = sc.next();\n            List<SinhVien> subList = new ArrayList<>();\n            for (SinhVien sv : list) {\n                if (sv.doanhNghiep.equals(dn)) {\n                    subList.add(sv);\n                }\n            }\n            Collections.sort(subList);\n            for (SinhVien sv : subList) {\n                System.out.println(sv);\n            }\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3015",
@@ -351,7 +351,7 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextLine()) return;\n        String name = sc.nextLine().trim();\n        long luongCoBan = sc.nextLong();\n        long soNgayCong = sc.nextLong();\n        sc.nextLine(); // consume newline\n        String chucVu = sc.nextLine().trim();\n\n        long tienLuong = luongCoBan * soNgayCong;\n        long thuong = 0;\n        if (soNgayCong >= 25) {\n            thuong = Math.round(tienLuong * 0.2);\n        } else if (soNgayCong >= 22) {\n            thuong = Math.round(tienLuong * 0.1);\n        } else {\n            thuong = 0;\n        }\n\n        long phuCap = 0;\n        if (chucVu.equals(\"GD\")) {\n            phuCap = 250000;\n        } else if (chucVu.equals(\"PGD\")) {\n            phuCap = 200000;\n        } else if (chucVu.equals(\"TP\")) {\n            phuCap = 180000;\n        } else if (chucVu.equals(\"NV\")) {\n            phuCap = 150000;\n        }\n\n        long thuNhap = tienLuong + thuong + phuCap;\n\n        System.out.println(\"NV01 \" + name + \" \" + tienLuong + \" \" + thuong + \" \" + phuCap + \" \" + thuNhap);\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3016",
@@ -361,7 +361,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Gamer {\n        String id;\n        String name;\n        String timeIn;\n        String timeOut;\n        int totalMinutes;\n\n        public Gamer(String id, String name, String timeIn, String timeOut) {\n            this.id = id;\n            this.name = name;\n            this.timeIn = timeIn;\n            this.timeOut = timeOut;\n            this.totalMinutes = parseTime(timeOut) - parseTime(timeIn);\n        }\n\n        private int parseTime(String t) {\n            String[] parts = t.split(\":\");\n            return Integer.parseInt(parts[0]) * 60 + Integer.parseInt(parts[1]);\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        List<Gamer> list = new ArrayList<>();\n        for (int i = 0; i < n; i++) {\n            String id = sc.nextLine().trim();\n            String name = sc.nextLine().trim();\n            String timeIn = sc.nextLine().trim();\n            String timeOut = sc.nextLine().trim();\n            list.add(new Gamer(id, name, timeIn, timeOut));\n        }\n\n        Collections.sort(list, new Comparator<Gamer>() {\n            @Override\n            public int compare(Gamer g1, Gamer g2) {\n                return Integer.compare(g2.totalMinutes, g1.totalMinutes);\n            }\n        });\n\n        for (Gamer g : list) {\n            int hours = g.totalMinutes / 60;\n            int mins = g.totalMinutes % 60;\n            System.out.println(g.id + \" \" + g.name + \" \" + hours + \" gio \" + mins + \" phut\");\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3017",
@@ -371,7 +371,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class HoaDon {\n        String ma;\n        String ten;\n        long soLuong;\n        long donGia;\n        long chietKhau;\n        long thanhToan;\n\n        public HoaDon(String ma, String ten, long soLuong, long donGia, long chietKhau) {\n            this.ma = ma;\n            this.ten = ten;\n            this.soLuong = soLuong;\n            this.donGia = donGia;\n            this.chietKhau = chietKhau;\n            this.thanhToan = soLuong * donGia - chietKhau;\n        }\n\n        @Override\n        public String toString() {\n            return ma + \" \" + ten + \" \" + soLuong + \" \" + donGia + \" \" + chietKhau + \" \" + thanhToan;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        List<HoaDon> ds = new ArrayList<HoaDon>();\n        \n        for (int i = 0; i < n; i++) {\n            sc.nextLine(); // clear newline\n            String ma = sc.nextLine().trim();\n            String ten = sc.nextLine().trim();\n            long soLuong = sc.nextLong();\n            long donGia = sc.nextLong();\n            long chietKhau = sc.nextLong();\n            ds.add(new HoaDon(ma, ten, soLuong, donGia, chietKhau));\n        }\n\n        Collections.sort(ds, new Comparator<HoaDon>() {\n            @Override\n            public int compare(HoaDon o1, HoaDon o2) {\n                if (o2.thanhToan > o1.thanhToan) return 1;\n                if (o2.thanhToan < o1.thanhToan) return -1;\n                return 0;\n            }\n        });\n\n        for (HoaDon hd : ds) {\n            System.out.println(hd);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3018",
@@ -381,7 +381,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Candidate implements Comparable<Candidate> {\n        String id;\n        String name;\n        double avgScore;\n        String rank;\n        int originalIndex;\n\n        public Candidate(String id, String name, double s1, double s2, int originalIndex) {\n            this.id = id;\n            this.name = name;\n            this.avgScore = (s1 + s2) / 2.0;\n            this.originalIndex = originalIndex;\n            \n            if (this.avgScore < 5.0) {\n                this.rank = \"TRUOT\";\n            } else if (this.avgScore < 8.0) {\n                this.rank = \"CAN NHAC\";\n            } else if (this.avgScore <= 9.5) {\n                this.rank = \"DAT\";\n            } else {\n                this.rank = \"XUAT SAC\";\n            }\n        }\n\n        @Override\n        public int compareTo(Candidate other) {\n            if (Double.compare(other.avgScore, this.avgScore) != 0) {\n                return Double.compare(other.avgScore, this.avgScore);\n            }\n            return Integer.compare(this.originalIndex, other.originalIndex);\n        }\n    }\n\n    public static double parseScore(String s) {\n        s = s.trim();\n        if (s.equals(\"10\") || s.equals(\"10.0\")) {\n            return 10.0;\n        }\n        if (s.contains(\".\")) {\n            return Double.parseDouble(s);\n        }\n        if (s.length() == 2) {\n            return Double.parseDouble(s.charAt(0) + \".\" + s.charAt(1));\n        } else if (s.length() == 1) {\n            return Double.parseDouble(s);\n        }\n        return Double.parseDouble(s);\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        Candidate[] list = new Candidate[n];\n        for (int i = 0; i < n; i++) {\n            String name = sc.nextLine().trim();\n            String s1Str = sc.nextLine().trim();\n            String s2Str = sc.nextLine().trim();\n\n            double s1 = parseScore(s1Str);\n            double s2 = parseScore(s2Str);\n\n            String id = String.format(\"TS%02d\", i + 1);\n            list[i] = new Candidate(id, name, s1, s2, i);\n        }\n\n        Arrays.sort(list);\n\n        for (int i = 0; i < n; i++) {\n            System.out.printf(\"%s %s %.2f %s\\n\", list[i].id, list[i].name, list[i].avgScore, list[i].rank);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3019",
@@ -391,7 +391,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.text.*;\nimport java.util.*;\n\npublic class Main {\n    static class Customer {\n        String id;\n        String name;\n        String room;\n        long days;\n        long totalMoney;\n\n        public Customer(String id, String name, String room, long days, long totalMoney) {\n            this.id = id;\n            this.name = name;\n            this.room = room;\n            this.days = days;\n            this.totalMoney = totalMoney;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine();\n\n        List<Customer> list = new ArrayList<>();\n        SimpleDateFormat sdf = new SimpleDateFormat(\"dd/MM/yyyy\");\n        sdf.setLenient(false);\n\n        for (int i = 1; i <= n; i++) {\n            String name = sc.nextLine().trim();\n            // Xử lý chuẩn hóa tên nếu cần (thường đề PTIT cho sẵn hoặc giữ nguyên khoảng trắng tùy ý, ở đây đề ví dụ giữ nguyên)\n            // Tuy nhiên input đôi khi có nhiều khoảng trắng, chuẩn hóa tên đơn giản:\n            name = name.replaceAll(\"\\\\s+\", \" \");\n            \n            String room = sc.nextLine().trim();\n            String checkInStr = sc.nextLine().trim();\n            String checkOutStr = sc.nextLine().trim();\n            long serviceFee = Long.parseLong(sc.nextLine().trim());\n\n            long days = 0;\n            try {\n                Date d1 = sdf.parse(checkInStr);\n                Date d2 = sdf.parse(checkOutStr);\n                long diffTime = d2.getTime() - d1.getTime();\n                days = diffTime / (1000 * 60 * 60 * 24) + 1;\n            } catch (Exception e) {\n                days = 0;\n            }\n\n            int floor = 0;\n            try {\n                floor = Integer.parseInt(room.substring(0, room.length() - 2));\n            } catch (Exception e) {\n                floor = 1;\n            }\n\n            long unitPrice = 0;\n            if (floor == 1) unitPrice = 25;\n            else if (floor == 2) unitPrice = 34;\n            else if (floor == 3) unitPrice = 50;\n            else if (floor == 4) unitPrice = 80;\n            else unitPrice = 50;\n\n            long totalMoney = days * unitPrice + serviceFee;\n            String id = String.format(\"KH%02d\", i);\n\n            list.add(new Customer(id, name, room, days, totalMoney));\n        }\n\n        Collections.sort(list, new Comparator<Customer>() {\n            @Override\n            public int compare(Customer o1, Customer o2) {\n                if (o2.totalMoney != o1.totalMoney) {\n                    return Long.compare(o2.totalMoney, o1.totalMoney);\n                }\n                return o1.id.compareTo(o2.id);\n            }\n        });\n\n        for (Customer c : list) {\n            System.out.println(c.id + \" \" + c.name + \" \" + c.room + \" \" + c.days + \" \" + c.totalMoney);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3020",
@@ -401,7 +401,7 @@
       "filename": "Main.java",
       "source_code": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n\n        long totalSalary = 0;\n\n        for (int i = 1; i <= n; i++) {\n            String name = sc.nextLine();\n            long daySalary = Long.parseLong(sc.nextLine().trim());\n            int workDays = Integer.parseInt(sc.nextLine().trim());\n            String pos = sc.nextLine().trim();\n\n            long monthSalary = daySalary * workDays;\n            long bonus = 0;\n            if (workDays >= 25) {\n                bonus = Math.round(monthSalary * 0.2);\n            } else if (workDays >= 22) {\n                bonus = Math.round(monthSalary * 0.1);\n            }\n\n            long allowance = 0;\n            if (pos.equals(\"GD\")) {\n                allowance = 250000;\n            } else if (pos.equals(\"PGD\")) {\n                allowance = 200000;\n            } else if (pos.equals(\"TP\")) {\n                allowance = 180000;\n            } else if (pos.equals(\"NV\")) {\n                allowance = 150000;\n            }\n\n            long realSalary = monthSalary + bonus + allowance;\n            totalSalary += realSalary;\n\n            String id = String.format(\"NV%02d\", i);\n            System.out.println(id + \" \" + name + \" \" + monthSalary + \" \" + bonus + \" \" + allowance + \" \" + realSalary);\n        }\n\n        System.out.println(\"Tong chi phi tien luong: \" + totalSalary);\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:47Z"
+      "updated_at": "2027-01-02T05:40:18Z"
     },
     {
       "code": "O3021",
@@ -411,7 +411,17 @@
       "filename": "Main.java",
       "source_code": "import java.util.*;\n\npublic class Main {\n    static class NhanVien {\n        String maNV;\n        String hoTen;\n        long luongCB;\n        int soNgayCong;\n        String chucVu;\n        long tienLuong;\n        long thuong;\n        long phuCap;\n        long thuNhap;\n\n        public NhanVien(int id, String hoTen, long luongCB, int soNgayCong, String chucVu) {\n            this.maNV = String.format(\"NV%02d\", id);\n            this.hoTen = hoTen;\n            this.luongCB = luongCB;\n            this.soNgayCong = soNgayCong;\n            this.chucVu = chucVu;\n\n            this.tienLuong = this.luongCB * this.soNgayCong;\n\n            if (this.soNgayCong >= 25) {\n                this.thuong = Math.round(this.tienLuong * 0.20);\n            } else if (this.soNgayCong >= 22) {\n                this.thuong = Math.round(this.tienLuong * 0.10);\n            } else {\n                this.thuong = 0;\n            }\n\n            if (this.chucVu.equals(\"GD\")) {\n                this.phuCap = 250000;\n            } else if (this.chucVu.equals(\"PGD\")) {\n                this.phuCap = 200000;\n            } else if (this.chucVu.equals(\"TP\")) {\n                this.phuCap = 180000;\n            } else {\n                this.phuCap = 150000;\n            }\n\n            this.thuNhap = this.tienLuong + this.thuong + this.phuCap;\n        }\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        List<NhanVien> list = new ArrayList<>();\n        \n        for (int i = 1; i <= n; i++) {\n            sc.nextLine(); // clear newline\n            String hoTen = sc.nextLine();\n            long luongCB = sc.nextLong();\n            int soNgayCong = sc.nextInt();\n            String chucVu = sc.next();\n            \n            list.add(new NhanVien(i, hoTen, luongCB, soNgayCong, chucVu));\n        }\n\n        Collections.sort(list, new Comparator<NhanVien>() {\n            @Override\n            public int compare(NhanVien o1, NhanVien o2) {\n                if (o2.thuNhap != o1.thuNhap) {\n                    return Long.compare(o2.thuNhap, o1.thuNhap);\n                }\n                return o1.maNV.compareTo(o2.maNV);\n            }\n        });\n\n        for (NhanVien nv : list) {\n            System.out.println(nv.maNV + \" \" + nv.hoTen + \" \" + nv.tienLuong + \" \" + nv.thuong + \" \" + nv.phuCap + \" \" + nv.thuNhap);\n        }\n    }\n}\n",
       "verdict": "AC",
-      "updated_at": "2027-01-02T05:39:46Z"
+      "updated_at": "2027-01-02T05:40:18Z"
+    },
+    {
+      "code": "O3022",
+      "title": "Học viện Công nghệ Bưu chính Viễn thông",
+      "language": "Java",
+      "lang_key": "java",
+      "filename": "Main.java",
+      "source_code": "import java.util.*;\nimport java.io.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        if (!sc.hasNextInt()) return;\n        int n = sc.nextInt();\n        sc.nextLine(); // consume newline\n        \n        for (int i = 1; i <= n; i++) {\n            String ten = sc.nextLine().trim();\n            String dvt = sc.nextLine().trim();\n            long donGiaNhap = Long.parseLong(sc.nextLine().trim());\n            long soLuong = Long.parseLong(sc.nextLine().trim());\n            \n            long phiVanChuyen = Math.round((double) (donGiaNhap * soLuong) * 0.05);\n            long thanhTien = donGiaNhap * soLuong + phiVanChuyen;\n            long giaBan = Math.round((double) thanhTien * 1.02);\n            \n            String maHang = String.format(\"MH%02d\", i);\n            System.out.println(maHang + \" \" + ten + \" \" + dvt + \" \" + phiVanChuyen + \" \" + thanhTien + \" \" + giaBan);\n        }\n    }\n}\n",
+      "verdict": "AC",
+      "updated_at": "2027-01-02T05:40:18Z"
     }
   ]
 }
